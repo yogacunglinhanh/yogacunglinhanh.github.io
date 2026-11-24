@@ -1,8 +1,28 @@
 ---
 layout: splash
-title: "Yoga Bầu Vượt Cạn – Tự Tập Tại Nhà Cùng Linh Anh"
-excerpt: "Khoá yoga bầu online giúp mẹ hiểu cơ thể, tập đúng và được Linh điều chỉnh riêng – từ thai kỳ đến 3 tháng sau sinh. Bắt đầu ngay hôm nay."
+title: "Yoga Bầu Vượt Cạn: Hành Trình Trọn Vẹn"
+excerpt: "12 tuần tập theo lịch của mẹ, kiến thức sinh nở từ A đến Z, và Linh sửa tư thế cho mẹ qua Zalo/Messenger. Bắt đầu ngay hôm nay."
 permalink: /khoa-hoc/yoga-bau-vuot-can/
+
+yoga-bau-vuot-can-intro:
+  - image_path: /assets/images/courses/yoga-bau-vuot-can-cover.jpg
+    alt: "Yoga Bầu Vượt Cạn: Hành Trình Trọn Vẹn"
+    title: "Yoga Bầu Vượt Cạn: Hành Trình Trọn Vẹn"
+    excerpt: >-
+      12 tuần tập theo lịch của mẹ, kiến thức sinh nở từ A đến Z, và Linh sửa tư thế cho mẹ qua Zalo/Messenger. Không cần canh giờ lên lớp, vẫn có người đồng hành.<br><br>
+      • Lộ trình 12 tuần, mỗi tuần biết rõ cần tập gì<br>
+      • Quay clip 1–2 phút, Linh xem và chỉnh tư thế cho mẹ<br>
+      • Trọn bộ Khóa Sinh Nở 101 đi kèm<br><br>
+    buttons:
+      - label: "Đăng Ký Ngay"
+        url: https://forms.gle/hJuC49WYqPv39qcS7
+        class: "btn--yoga"
+      - label: "Xem Gói Gồm Gì"
+        url: /khoa-hoc/yoga-bau-vuot-can/#hành-trình-trọn-vẹn-gồm-gì
+        class: "btn--explore"
+      - label: "Xem Mức Đầu Tư"
+        url: /khoa-hoc/yoga-bau-vuot-can/#mức-đầu-tư
+        class: "btn--buy"
 
 yoga-bau-vuot-can-thu-ngo:
   - image_path: /assets/images/courses/yoga-bau-vuot-can-thu-ngo.jpg
@@ -12,45 +32,8 @@ yoga-bau-vuot-can-thu-ngo:
       Chào bạn, mình là Linh.<br><br>
       Mình sinh bé đầu lúc tuổi đã lớn 33 tuổi nhưng chỉ sau 2.5 tiếng từ khi cơn gò đến, bé đã ra. Mình không cần 1 chút can thiệp gì từ y tế ngay cả thuốc tê. Trong suốt thai kỳ của mình, mình cũng trộm vía ít đau lưng, ít phù chân, không tiểu đường thai kỳ...<br><br>
       Có lẽ 1 phần chắc chắn là may mắn, nhưng 1 phần cũng chắc chắn là những thực hành, luyện tập mình đã làm từ ngay lúc mang bầu.<br><br>
-
       Đó là lý do mình tạo ra **Yoga Bầu Vượt Cạn** để chia sẻ những thực hành trong giai đoạn mang bầu của mình cho các mẹ. Dù là mang thai tập đầu hay tập 2 hay 3, các mẹ sẽ được chuẩn bị kiến thức và bài tập kỹ lưỡng để giảm thiểu những triệu chứng mệt mỏi của bầu bí, cũng như giảm cái đau lúc sinh nở và hồi phục sau sinh.<br><br>
-      Bạn thực sự không phải tập theo một giáo án chung cho tất cả mọi người, mà sẽ nhận được sự đồng hành riêng 1:1 của Linh.<br><br>
-      ***Nếu bạn vẫn đang băn khoăn không biết bắt đầu từ đâu...hãy tiếp tục đọc để hiểu hơn cách mình sẽ đồng hành cùng bạn.***
-    url: /khoa-hoc/yoga-bau-vuot-can/#v%E1%BB%81-linh
-    btn_class: "btn--yoga"
-
-yoga-bau-vuot-can-intro:
-  - image_path: /assets/images/courses/yoga-bau-vuot-can-cover.jpg
-    alt: "Yoga Bầu Vượt Cạn – Tự Tập Tại Nhà"
-    title: "Yoga Bầu Vượt Cạn – Tự Tập Tại Nhà, Có Linh Đồng Hành"
-    excerpt: >-
-      Nghiên cứu quốc tế cho thấy mẹ bầu cần tập ít nhất 2 lần mỗi tuần, liên tục khoảng 12 tuần để thấy thay đổi rõ ràng. Điều quan trọng nhất không phải tập nhiều, mà là tập <strong>đúng và đủ</strong> cho chính cơ thể mình.<br><br>
-      Chính vì thế mình đã thiết kế ra lớp kéo dài 12 tuần với ít nhất 2 bài tập dài để mẹ có thể luyện tập chuẩn bị cho cơ thể trước và sau sinh.<br><br>
-      • Gần 40 video bài giảng & bài tập, xem lại không giới hạn trong 1 năm<br>
-      • Kiến thức sinh nở bài bản mà ở trên YouTube Việt Nam hầu như không ai dạy<br>
-      • Mỗi tuần mẹ gửi Linh 1 video hoặc 1 câu hỏi, Linh sẽ trả lời riêng cho mẹ<br>
-      • Bạn có thể bắt đầu ngay hôm nay mà không cần chờ lớp<br><br>
-    buttons:
-      - label: "Bắt Đầu Ngay"
-        url: https://forms.gle/hJuC49WYqPv39qcS7
-        class: "btn--yoga"
-      - label: "Xem Lộ Trình"
-        url: /khoa-hoc/yoga-bau-vuot-can/#l%E1%BB%99-tr%C3%ACnh-h%E1%BB%8Dc-t%E1%BA%ADp
-        class: "btn--explore"
-      - label: "Xem Mức Đầu Tư"
-        url: /khoa-hoc/yoga-bau-vuot-can/#m%E1%BB%A9c-%C4%91%E1%BA%A7u-t%C6%B0
-        class: "btn--buy"
-
-yoga-bau-vuot-can-3-buoc:
-  - title: "1. Hiểu – Khoá Sinh Nở 101"
-    excerpt: >-
-      Đây là những điều ít ai dạy mẹ bầu ở Việt Nam như là các giai đoạn chuyển dạ, những nhóm cơ quyết định cuộc sinh, và cách phục hồi đúng sau sinh. Xem xong, mẹ sẽ biết rõ <strong>vì sao</strong> mình tập từng động tác và nó giúp gì khi sinh, chứ không phải học vẹt như trên YouTube.
-  - title: "2. Tập đúng – Thư Viện Luyện Tập"
-    excerpt: >-
-      Các bài tập trước sinh và 3 tháng đầu sau sinh đã được Linh chọn lọc, tập bất cứ lúc nào. Vì đã hiểu nguyên lý, mẹ cũng tự đánh giá được bài nào an toàn và phù hợp khi muốn tập thêm trên YouTube.
-  - title: "3. Được điều chỉnh riêng – Linh đồng hành"
-    excerpt: >-
-      Một bài rất tốt cho mẹ này có thể không hợp với mẹ khác, nên mẹ không nên tập đại trà theo một giáo án chung, hay tập YouTube thôi. Mẹ cần có người đồng hành, tư vấn. Mỗi tuần mẹ gửi video hoặc câu hỏi, Linh xem và trả lời riêng cho mẹ.
+      ***Nếu bạn vẫn đang băn khoăn không biết bắt đầu từ đâu, hãy để mình đồng hành cùng bạn.***
 
 yoga-bau-vuot-can-module1:
   - image_path: /assets/images/courses/yoga-bau-vuot-can-week1.jpg
@@ -62,8 +45,8 @@ yoga-bau-vuot-can-module1:
       <li>Lợi ích của Yoga với mẹ bầu.</li>
 yoga-bau-vuot-can-module2:
   - image_path: /assets/images/courses/yoga-bau-vuot-can-module2.png
-    alt: "Module 2: Bản Đồ Vượt Cạn – Hiểu Để Tự Tin"
-    title: "Module 2: Bản Đồ Vượt Cạn – Hiểu Để Tự Tin"
+    alt: "Module 2: Bản Đồ Vượt Cạn"
+    title: "Module 2: Bản Đồ Vượt Cạn, Hiểu Để Tự Tin"
     excerpt: >-
       <li>Các giai đoạn khi đi sinh & kỹ thuật Yoga trong phòng sinh cơ bản.</li>
       <li>Khi nào nên đến bệnh viện.</li>
@@ -73,15 +56,15 @@ yoga-bau-vuot-can-module2:
       <li>Đồ chuẩn bị đi sinh cho mẹ.</li>
 yoga-bau-vuot-can-module3:
   - image_path: /assets/images/courses/yoga-bau-vuot-can-module3.png
-    alt: "Module 3: Làm Chủ Nhóm Cơ Vàng Cho Ngày Vượt Cạn"
-    title: "Module 3: Làm Chủ Nhóm Cơ Vàng Cho Ngày Vượt Cạn"
+    alt: "Module 3: Cơ Sàn Chậu"
+    title: "Module 3: Cơ Sàn Chậu, Đi Tiểu Nhẹ Nhàng, Rặn Hiệu Quả"
     excerpt: >-
       <li>Khám phá các nhóm cơ quyết định cuộc sinh, đặc biệt là vùng sàn chậu.</li>
       <li>Lý thuyết & thực hành từng nhóm cơ → giảm rách tầng sinh môn, giảm són tiểu, phục hồi nhanh sau sinh.</li>
 yoga-bau-vuot-can-module4:
   - image_path: /assets/images/courses/yoga-bau-vuot-can-week10.jpg
-    alt: "Module 4: Vũ Khí Yoga & Thiền Trong Phòng Sinh"
-    title: "Module 4: Vũ Khí Yoga & Thiền Trong Phòng Sinh"
+    alt: "Module 4: Công Cụ Giảm Đau Trong Phòng Sinh"
+    title: "Module 4: Công Cụ Giảm Đau Trong Phòng Sinh"
     excerpt: >-
       <li>Tư thế sinh, kỹ thuật thở khi chuyển dạ và cách đối phó với cơn đau.</li>
       <li>Những chia sẻ chuyên sâu giúp mẹ vững tin và có kỹ thuật tối ưu nhất để vượt cạn thuận lợi.</li>
@@ -93,7 +76,7 @@ yoga-bau-vuot-can-module5:
       <li>Tập cơ sàn chậu, cơ bụng "đúng, an toàn" ngay sau khi sinh, giúp cơ hồi phục nhanh nhất.</li>
       <li>Bài tập nhẹ nhàng tránh đau mỏi cổ, vai gáy, đau lưng cho mẹ mới sinh.</li>
       <li>Thực hành thở & thiền giúp giảm căng thẳng sau sinh.</li>
-      <li>Cách chăm sóc nếu mẹ đẻ mổ – chuẩn bị cho mọi trường hợp.</li>
+      <li>Cách chăm sóc nếu mẹ đẻ mổ, chuẩn bị cho mọi trường hợp.</li>
 
 testimonial_images:
   - src: "/assets/images/testimonials/yoga-bau-vuot-can-feedback1.jpg"
@@ -111,66 +94,43 @@ testimonial_images:
 <!-- markdownlint-disable MD033 -->
 <!-- markdownlint-disable MD026 -->
 
-<div style="background:#f3f8f5; border-left:4px solid #5fad8e; padding:0.8em 1.2em; margin-bottom:1.5em;">
-  🌿 <strong>Lớp Live đang tạm nghỉ, dự kiến mở lại tháng 1/2027.</strong> Mẹ có thể bắt đầu ngay hôm nay với gói <strong>Vượt Cạn Tại Nhà</strong> và nâng cấp lên Live khi lớp mở mà không mất khoản nào đã đóng.
-</div>
+{% include feature_row_custom.html id="yoga-bau-vuot-can-intro" type="right" %}
 
-## Bạn có phải là....
+## Bạn có phải là…
 
-- Mẹ bầu từ tuần 20 trở đi muốn chủ động trong hành trình sinh nở.<br>
-- Mẹ bầu đang làm việc văn phòng, ngồi nhiều, hay bị phù nề, chuột rút, khó thở.<br>
-- Mẹ bầu bị thai kỳ tiểu đường, són tiểu khi cười to, hắt hơi.<br>
-- Mẹ bầu muốn tăng khả năng sinh thường, và cũng muốn chuẩn bị cho sinh mổ nếu cần thiết.<br>
-- Mẹ bầu không biết bắt đầu từ đâu, nhưng không muốn “phó mặc” ca sinh cho bác sĩ.<br>
-  Bạn đã tìm đến đúng chỗ :)
+- Mẹ bầu lần đầu, muốn chuẩn bị kỹ nhưng không biết bắt đầu từ đâu
+- Mẹ đã tập yoga bầu trên YouTube, nhưng không chắc mình tập đúng chưa
+- Mẹ làm văn phòng, ngồi nhiều, đau lưng, phù chân
+- Mẹ bị tiểu đêm, són tiểu khi cười to, hắt hơi
+- Mẹ sợ đẻ đau, muốn tăng khả năng sinh thường
+- Mẹ 30+ tuổi, lo cho sức khỏe của mình
+- Mẹ bận, không theo được lớp có lịch cố định
+
+Bạn đã tìm đến đúng chỗ :)
 
 {% include feature_row id="yoga-bau-vuot-can-thu-ngo" type="left" %}
 
-{% include feature_row_custom.html id="yoga-bau-vuot-can-intro" type="right" %}
+## Hành Trình Trọn Vẹn Gồm Gì
 
-## 3 Bước Tập Hiệu Quả: Hiểu → Tập Đúng → Được Điều Chỉnh Riêng
+Nghiên cứu quốc tế cho thấy mẹ bầu cần tập ít nhất 2 lần mỗi tuần, trong ít nhất 12 tuần, để cảm nhận được thay đổi của cơ thể. Gói này được xây đúng theo nhịp đó.
 
-{% include feature_row id="yoga-bau-vuot-can-3-buoc" %}
+### 1. Lộ trình tập 12 tuần (Thư Viện)
 
-**Đích đến mình muốn đưa bạn đến:** giảm đau khi sinh thường, rút ngắn thời gian đau cơn gò và rách rạch cô bé, giảm căng thẳng mệt mỏi lúc bầu và sau sinh ngay cả nếu sinh mổ, và phục hồi sau sinh nhẹ nhàng hơn. 
+- Mỗi tuần một chủ đề, đủ bài để mẹ tập 2 lần
+- Bài ngắn cho ngày mệt, bài dài cho ngày có thời gian
+- Bài riêng cho triệu chứng hay gặp: đau lưng, phù chân, khó ngủ, tiểu đêm
+- Cơ sàn chậu, mở khớp háng, tăng sức mạnh bụng, mông, chân, tập với bóng yoga
+- Bài tập 3 tháng đầu sau sinh
 
-## Có Linh Đồng Hành
+### 2. Linh sửa tư thế qua Zalo/Messenger
 
-Vì không có 2 thai kỳ nào giống nhau, có mẹ sẽ bị tiểu đường thai kỳ, mẹ bị đau lưng, mẹ bị són tiểu, mẹ có ngôi thai chưa thuận. Với mỗi tình trạng cơ thể, mỗi mẹ sẽ cần những điều chỉnh khác nhau. Ví dụ: động tác squat, con bướm có thể tốt cho 1 mẹ nhưng cực kỳ có hại cho mẹ khác. 
-Chính vì thế, trong gói Vượt Cạn Tại Nhà, Linh đồng hành 1:1 với mẹ **trong suốt thai kỳ,ngay cả khi sinh xong**:
+- Mẹ quay clip 1–2 phút động tác còn phân vân, gửi cho Linh
+- Linh phản hồi trong 24–48 giờ, chỉ rõ chỗ cần chỉnh và động tác nên bỏ hoặc giữ với tình trạng của mẹ
+- Mẹ gửi clip hàng tuần, suốt 12 tuần
 
-- **Tư vấn đầu khoá:** mẹ điền form về tình trạng thai kỳ, Linh sẽ khuyên những bài trọng tâm dành riêng cho mẹ.
-- **Mỗi tuần 1 lượt hỏi Linh:** mẹ có thể gửi 1 video để Linh sửa tư thế, hoặc 1 câu hỏi về cơ thể và bài tập.
-- **Trả lời riêng 1:1:** Linh trả lời trực tiếp cho mẹ, không phải câu trả lời chung trong nhóm.
+> Ví dụ: không phải ai cũng nên squat. Nếu đến tuần 34 bé chưa quay đầu, squat có thể khiến bé khó quay hơn. Đây là điều video YouTube không thể nói riêng với mẹ.
 
-<table>
-  <tr>
-    <th style="text-align: center;">✅ Linh hỗ trợ</th>
-    <th style="text-align: center;">Ngoài phạm vi của khoá</th>
-  </tr>
-  <tr>
-    <td>Sửa tư thế, độ an toàn của động tác</td>
-    <td>Tư vấn tâm lý, trị liệu cảm xúc</td>
-  </tr>
-  <tr>
-    <td>Chọn và điều chỉnh bài tập theo tình trạng cơ thể, tuần thai</td>
-    <td>Trò chuyện, tâm sự hằng ngày</td>
-  </tr>
-  <tr>
-    <td>Giải thích kiến thức trong khoá học</td>
-    <td>Chẩn đoán hay thay thế ý kiến bác sĩ</td>
-  </tr>
-  <tr>
-    <td>Gợi ý bài tập cho triệu chứng thai kỳ phổ biến</td>
-    <td>Câu hỏi không liên quan đến yoga và cơ thể</td>
-  </tr>
-</table>
-
-Là 1 giáo viên thai sản, Linh sẽ tập trung hết sức vào điều mình làm tốt nhất là giúp cơ thể mẹ sẵn sàng cho ngày vượt cạn. Với các vấn đề sức khoẻ hay tâm lý, Linh sẽ khuyên mẹ trao đổi với bác sĩ hoặc chuyên gia phù hợp.
-
-## Lộ Trình Học Tập
-
-👉 5 module bài giảng đi từ thai kỳ, phòng sinh đến sau sinh, kèm Thư Viện bài tập để mẹ thực hành song song. Mỗi tuần chỉ 2–3 bài, tập lúc nào cũng được, miễn là đúng & đều 💛.
+### 3. Khóa Sinh Nở 101 (đầy đủ 5 module)
 
 {% include feature_row id="yoga-bau-vuot-can-module1" type="left" %}
 
@@ -182,121 +142,73 @@ Là 1 giáo viên thai sản, Linh sẽ tập trung hết sức vào điều mì
 
 {% include feature_row id="yoga-bau-vuot-can-module5" type="left" %}
 
-### Sau khi đăng ký khoá, mẹ sẽ cầm về dùng được ngay
+### 4. Nhóm các mẹ cùng khóa
 
-- Birth Action Plan – bản PDF mẫu điền sẵn để giúp bạn có kể hoạch sinh nở phù hợp nhất với bạn
-- Kỹ thuật yoga và thở dùng trong phòng sinh
-- Bài tập cơ sàn chậu, cơ bụng an toàn ngay sau sinh, kể cả cho mẹ đẻ mổ
-- Bài tập cho các triệu chứng thai kỳ phổ biến
-- Dấu hiệu nào thì nên đến bệnh viện
-- - Danh sách đồ đi sinh cho mẹ để phục hồi sau sinh nhanh chóng
+Hỏi đáp, chia sẻ với Linh và các mẹ đang ở cùng giai đoạn.
 
+## Thế Nào Là Một Lớp Yoga Bầu Tốt Cho Sinh Nở?
 
-## Mức Đầu Tư
+Nhiều mẹ đến với Linh sau khi đã tập yoga bầu trên YouTube. Tập vậy vẫn tốt hơn không tập, nhưng đây là 7 tiêu chuẩn Linh dùng để đánh giá một lớp yoga bầu có thật sự chuẩn bị cho cuộc sinh hay không.
 
-<table>
-  <tr>
-    <th style="text-align: center;"></th>
-    <th style="text-align: center;">Khoá Sinh Nở 101</th>
-    <th style="text-align: center; background:#5fad8e; color:white;">⭐ Vượt Cạn Tại Nhà<br><small>Được chọn nhiều nhất</small></th>
-    <th style="text-align: center;">Thư Viện Luyện Tập</th>
-  </tr>
-  <tr>
-    <td>Dành cho</td>
-    <td>Mẹ chỉ muốn hiểu kiến thức sinh nở</td>
-    <td style="background:#f3f8f5;">Mẹ muốn hiểu, tập đúng và có Linh điều chỉnh riêng</td>
-    <td>Mẹ đã có nền tảng, cần thêm bài tập</td>
-  </tr>
-  <tr>
-    <td>Khoá Sinh Nở 101 (5 module)</td>
-    <td style="text-align: center;">✅</td>
-    <td style="text-align: center; background:#f3f8f5;">✅</td>
-    <td style="text-align: center;">—</td>
-  </tr>
-  <tr>
-    <td>Thư Viện bài tập trước & sau sinh</td>
-    <td style="text-align: center;">—</td>
-    <td style="text-align: center; background:#f3f8f5;">✅</td>
-    <td style="text-align: center;">✅</td>
-  </tr>
-  <tr>
-    <td>Tư vấn đầu khoá</td>
-    <td style="text-align: center;">—</td>
-    <td style="text-align: center; background:#f3f8f5;">✅</td>
-    <td style="text-align: center;">—</td>
-  </tr>
-  <tr>
-    <td>Mỗi tuần 1 video hoặc 1 câu hỏi, Linh trả lời riêng</td>
-    <td style="text-align: center;">—</td>
-    <td style="text-align: center; background:#f3f8f5;">✅ 12 tuần</td>
-    <td style="text-align: center;">—</td>
-  </tr>
-  <tr>
-    <td>Thời hạn truy cập</td>
-    <td style="text-align: center;">1 năm</td>
-    <td style="text-align: center; background:#f3f8f5;">1 năm</td>
-    <td style="text-align: center;">1 năm</td>
-  </tr>
-  <tr>
-    <td>Mức Đầu Tư</td>
-    <td style="text-align: center;"><strong>2.300.000đ</strong></td>
-    <td style="text-align: center; background:#f3f8f5;"><strong style="color: green; font-size:1.2em;">3.300.000đ</strong></td>
-    <td style="text-align: center;"><strong>1.100.000đ</strong></td>
-  </tr>
-</table>
+| Tiêu chuẩn | Tự tập video trên mạng | Hành Trình Trọn Vẹn |
+| --- | --- | --- |
+| 1. Giải thích giãn & siết cơ sàn chậu | Thường chỉ có động tác, nhưng không hướng dẫn siết hay giãn | Cả siết và giãn, theo từng giai đoạn |
+| 2. Giải thích từng động tác và ai nên tránh | Ít khi có | Có, và Linh chỉnh theo tình trạng của mẹ |
+| 3. Mở khớp háng để bé dễ xuống | Có | Có |
+| 4. Tăng sức mạnh bụng, mông, chân | Hiếm | Có, giúp đỡ đau lưng và rặn dễ hơn |
+| 5. Bài riêng cho triệu chứng bầu | Rải rác, phải tự tìm | Có sẵn trong Thư Viện |
+| 6. Tập với bóng yoga | Ít | Có |
+| 7. Củng cố tinh thần, niềm tin vào cơ thể | Không có người đồng hành | Thiền, thở, và Linh đồng hành suốt 12 tuần |
 
-<div style="border:2px solid #5fad8e; padding:1em 1.2em; margin:1.5em 0;">
-  <strong>Gói Vượt Cạn Tại Nhà gồm:</strong><br>
-  • Khoá Sinh Nở 101 – trị giá 2.300.000đ<br>
-  • Thư Viện Luyện Tập – trị giá 1.100.000đ<br>
-  • Linh đồng hành 1:1 đến khi sinh – <em>chỉ có trong gói này</em><br><br>
-  👉 <strong>Mẹ đầu tư: 3.300.000đ</strong> – bằng giá mua lẻ hai khoá, nhưng có thêm Linh đi cùng.<br>
-  Có hỗ trợ chia 2 đợt thanh toán nếu cần.
-</div>
-
-**_Bạn muốn học Live sau này?_** Lớp Live (12 buổi, lớp dưới 6 người) dự kiến mở lại tháng 1/2027 với gói Hành Trình Trọn Vẹn 4.700.000đ. Nếu bạn đã mua Vượt Cạn Tại Nhà thì chỉ cần đóng thêm **1.400.000đ** để nâng cấp. Toàn bộ 3.300.000đ đã đóng được trừ 100%.
-
-**_Lưu Ý: Để đảm bảo chất lượng đồng hành 1:1, mỗi tháng Linh chỉ nhận tối đa 10 mẹ đăng ký gói Vượt Cạn Tại Nhà._**
-
-<div style="text-align: center;">
-  <a href="https://forms.gle/hJuC49WYqPv39qcS7"
-     style="display: inline-block; margin: 0.5em; padding: 0.6em 1.2em;
-            background-color: #5fad8e; color:white; border-radius: 0;
-            text-decoration: none; font-weight: bold;">
-    Bắt Đầu Ngay
-  </a>
-</div>
-
-## TEST nhanh 3 phút kiểm tra tình trạng sức khoẻ & kiến thức chuẩn bị sinh thường của mẹ
-
-Bài TEST sẽ giúp bạn hiểu được những gì bạn có thể tìm hiểu và luyện tập để giúp bạn có hành trình sinh nở nhẹ nhất có thể, đặc biệt là sinh thường. 
-[Làm Test Ngay](https://yogacunglinhanh.com/blogs/co-the-ban-da-san-sang-cho-sinh-thuong-chua/){: .btn .btn-tertiary style="margin:0.5em;padding:0.6em 1.2em;background:#301D10;color:white;border-radius:0;text-decoration:none;"}
+Không cần tập nhiều bài. Cần tập đúng và đủ, trong thời gian mẹ có.
 
 ## Mẹ Nên Chọn Gói Nào?
 
-- **Mẹ dự sinh trước tháng 4/2027:** hãy chọn Vượt Cạn Tại Nhà và bắt đầu ngay. Mỗi tuần bắt đầu sớm là thêm một tuần cơ thể được chuẩn bị.
-- **Mẹ dự sinh sau tháng 4/2027 và muốn học Live:** vẫn nên bắt đầu ngay với Vượt Cạn Tại Nhà để nắm kiến thức nền, rồi nâng cấp lên Live khi lớp mở.
-- **Mẹ chỉ cần kiến thức, đã có thói quen tập:** Hãy chọn Khoá Sinh Nở 101.
-- **Mẹ đã học 101 hoặc đã có nền tảng yoga bầu tốt, cần thêm bài tập:** Hãy chọn Thư Viện Luyện Tập.
+| Tuần thai hiện tại | Gói phù hợp | Mẹ tập trung vào |
+| --- | --- | --- |
+| Dưới 30 tuần | Hành Trình Trọn Vẹn | Đi trọn 12 tuần, xây nền sức mạnh và cơ sàn chậu từ sớm |
+| 30–34 tuần | Hành Trình Trọn Vẹn | Ưu tiên giãn cơ sàn chậu, mở háng, kỹ thuật phòng sinh; phần còn lại tập sau sinh |
+| Từ 34 tuần | Khóa Sinh Nở 101 | Kiến thức và kỹ thuật dùng ngay trong phòng sinh, có thể nâng cấp sau |
 
-Nếu bạn vẫn đang băn khoăn, chưa chắc gói nào hợp với mình? [Nhắn Linh qua Facebook](https://www.facebook.com/ngoclinhdnl/) , mình sẽ tư vấn thêm.
+### TEST nhanh 3 phút: mẹ đã sẵn sàng cho sinh thường chưa?
 
-## 🌟 ⏳ Khi mẹ biết mình có thể sinh thường 1 cách tự tin, mạnh mẽ và kết nối trọn vẹn với con hơn, đó là khi hành trình sinh nở này không chỉ sinh ra con, mà còn sinh ra mẹ, 1 người mẹ tràn đầy sức mạnh
+Bài TEST giúp mẹ biết mình cần tìm hiểu và luyện tập thêm điều gì để có hành trình sinh nở nhẹ nhất có thể, đặc biệt là sinh thường. Dành cho mẹ từ tuần 20 trở đi.
 
-Bạn ơi, bạn không cần chờ lớp mở. Bạn có thể xem bài học đầu tiên ngay tối nay, và gửi Linh video đầu tiên ngay tuần này.
+[Làm Test Ngay](https://yogacunglinhanh.com/blogs/co-the-ban-da-san-sang-cho-sinh-thuong-chua/){: .btn .btn-tertiary style="margin:0.5em;padding:0.6em 1.2em;background:#301D10;color:white;border-radius:0;text-decoration:none;"}
 
-Mỗi tuần bạn tập là thêm một tuần cơ thể khoẻ hơn, tinh thần vững vàng hơn.
+## Mức Đầu Tư
 
-Hãy nhớ, khả năng sinh thường được quyết định từ những gì bạn làm bây giờ, không phải khi vào phòng sinh.
+| | Khóa Sinh Nở 101 | Hành Trình Trọn Vẹn |
+| --- | --- | --- |
+| 5 module kiến thức sinh nở | ✅ | ✅ |
+| Lộ trình tập 12 tuần + bài sau sinh | ❌ | ✅ |
+| Linh sửa tư thế qua Zalo/Messenger | ❌ | ✅ |
+| Nhóm các mẹ | ✅ | ✅ |
+| Truy cập | 1 năm | 1 năm |
+| **Giá** | **2.300.000đ** | **3.500.000đ** |
+
+- Hỗ trợ chia 2 đợt thanh toán.
+- Hoàn tiền trong 7 ngày nếu mẹ thấy khóa học không phù hợp.
+- Đã mua Khóa 101? Nâng cấp chỉ trả phần chênh lệch.
+- Chưa tới 600.000đ mỗi tháng cho 6 tháng quan trọng nhất: 3 tháng cuối thai kỳ và 3 tháng đầu sau sinh.
 
 <div style="text-align: center;">
   <a href="https://forms.gle/hJuC49WYqPv39qcS7"
      style="display: inline-block; margin: 0.5em; padding: 0.6em 1.2em;
             background-color: #5fad8e; color:white; border-radius: 0;
             text-decoration: none; font-weight: bold;">
-    Bắt Đầu Ngay
+    Đăng Ký Hành Trình Trọn Vẹn
   </a>
 </div>
+
+## Lớp Live: Đang Nhận Đăng Ký Quan Tâm
+
+Mẹ muốn tập trực tiếp cùng Linh? Lớp Live nhóm nhỏ (dưới 6 người) sẽ mở khi đủ người đăng ký. Khung giờ dự kiến: sáng Chủ Nhật, 10:30 giờ Sydney, 7:30 giờ Việt Nam.
+
+- Mẹ đã mua Hành Trình Trọn Vẹn hoặc Khóa 101 được ưu tiên chỗ và chỉ trả phần chênh lệch.
+- Đăng ký quan tâm không mất phí. Linh sẽ nhắn khi lớp mở.
+
+[Đăng Ký Quan Tâm Lớp Live](https://www.facebook.com/ngoclinhdnl/){: .btn .btn-tertiary style="margin:0.5em;padding:0.6em 1.2em;background:#301D10;color:white;border-radius:0;text-decoration:none;"}
 
 ## Chia Sẻ Từ Các Học Viên Cũ
 
@@ -306,7 +218,7 @@ Hãy nhớ, khả năng sinh thường được quyết định từ những gì
 
 Chào bạn, mình là Linh Đặng, là giáo viên Yoga chuyên sâu về thai sản và hồi phục sau sinh. Mình được chứng nhận Prenatal & Post Natal ở 2 trung tâm nổi tiếng ở Úc, [Bliss Baby Yoga](https://blissbabyyoga.com/) và [Body Mind Life](https://www.bodymindlife.com/about) với
 
-🎓 360+ đào tạo nền tảng về yoga nền tảng, giải phẫu học & năng lượng
+🎓 360+ giờ đào tạo nền tảng về yoga, giải phẫu học & năng lượng
 
 🤱 160+ giờ chuyên sâu về yoga thai sản & hồi phục sau sinh
 
@@ -314,81 +226,13 @@ Chào bạn, mình là Linh Đặng, là giáo viên Yoga chuyên sâu về thai
 
 👩‍👧 Mẹ của bé Chanh, đã sinh thường nhanh chóng chỉ trong 3 tiếng hơn và trải qua hành trình hồi phục sau sinh thành công, và đã giúp rất nhiều mẹ Việt trên toàn thế giới, đặc biệt là mẹ bầu lần đầu có trải nghiệm sinh nở "bớt đau" hơn, "tự tin" hơn.
 
-Khoá học phù hợp cả với mẹ có vấn đề cơ xương khớp hoặc hạn chế vận động, vì Linh xem video và điều chỉnh bài tập riêng cho từng mẹ. Bạn có thể theo dõi [YouTube Yoga cùng Linh Anh](https://www.youtube.com/@yogacunglinhanh-noibanketn8829) để hiểu hơn cách mình dạy.
+Khóa học phù hợp cả với mẹ có vấn đề cơ xương khớp hoặc hạn chế vận động, vì Linh xem video và điều chỉnh bài tập riêng cho từng mẹ.
 
 [Chat Với Linh Qua Facebook](https://www.facebook.com/ngoclinhdnl/){: .btn .btn-tertiary style="margin:0.5em;padding:0.6em 1.2em;background:#301D10;color:white;border-radius:0;text-decoration:none;"}
-[Xem Tips Sinh Nở Trên YouTube](https://www.youtube.com/playlist?list=PL-U5o45t3xZgy_-zVaA288VzX6DaCRHpg){: .btn .btn-primary style="margin:0.5em;padding:0.6em 1.2em;background:#301D10;color:white;border-radius:0;text-decoration:none;"}
 
-## Câu Hỏi Thường Hỏi (FAQ)
+## Học Thử: Xem Cách Linh Dạy
 
-<details>
-  <summary><strong>Thời Điểm Phù Hợp Để Tập Yoga Bầu là khi nào?</strong></summary>
-  <p>3 Tháng Giữa được được xem là "cửa sổ vàng" để bắt đầu chuẩn bị. Thế nên khi bạn bắt đầu sang tuần thứ 14, bạn có thể tập. Lúc đó</p>
-  <ul>
-    <li>Cơ thể vẫn đủ linh hoạt để tập luyện hiệu quả.</li>
-    <li>Còn đủ thời gian để thực hành và biến mỗi kỹ thuật thành phản xạ tự nhiên.</li>
-    <li>Tâm trí vẫn thoải mái để tiếp thu thông tin mới.</li>
-  </ul>
-  <p>Muộn nhất để bắt đầu là khoảng tuần 33. Nếu mẹ đã qua mốc này, hãy nhắn Linh để được tư vấn nên tập trung vào phần nào.</p>
-</details>
-
-<details>
-  <summary><strong>Trên YouTube có rất nhiều video yoga bầu, mình có cần học khoá không?</strong></summary>
-  <p>YouTube không xấu. Cái thiếu là mẹ không biết bài nào phù hợp với <strong>chính mình</strong>, vì mỗi video được làm cho số đông. Khoá học giúp mẹ hai việc:</p>
-  <ul>
-    <li><strong>Hiểu tại sao:</strong> sau Khoá Sinh Nở 101, mẹ tự nhìn ra động tác nào an toàn, động tác nào nên tránh, và có thể tập thêm trên YouTube một cách tự tin.</li>
-    <li><strong>Được điều chỉnh riêng:</strong> Linh xem tình trạng của mẹ và chỉ ra 2–3 bài thật sự cần. Tập đúng và đủ hiệu quả hơn nhiều so với tập 20 video mà không biết nó giúp gì cho mình.</li>
-  </ul>
-</details>
-
-<details>
-  <summary><strong>Tự tập ở nhà có an toàn không?</strong></summary>
-  <p>Có, nếu mẹ hiểu nguyên lý và được điều chỉnh đúng. Module 1 hướng dẫn cách tập an toàn theo từng giai đoạn. Đầu khoá, Linh xem tình trạng của mẹ và gợi ý bài trọng tâm. Mỗi tuần mẹ có thể gửi video để Linh sửa tư thế.</p>
-</details>
-
-<details>
-  <summary><strong>"Mỗi tuần 1 lượt hỏi Linh" nghĩa là gì?</strong></summary>
-  <p>Trong 12 tuần kể từ ngày đăng ký, mỗi tuần mẹ gửi Linh 1 video để sửa tư thế hoặc 1 câu hỏi về cơ thể và bài tập. Linh trả lời riêng cho mẹ. Lượt không dùng trong tuần không cộng dồn sang tuần sau.</p>
-</details>
-
-<details>
-  <summary><strong>Linh có tư vấn tâm lý hay trò chuyện tâm sự không?</strong></summary>
-  <p>Khoá học tập trung vào yoga và cơ thể, nên Linh không nhận tư vấn tâm lý hay trò chuyện tâm sự hằng ngày. Thực hành thở và thiền trong khoá giúp mẹ giảm căng thẳng. Nếu mẹ có dấu hiệu lo âu hay trầm cảm kéo dài, Linh khuyên mẹ tìm đến bác sĩ hoặc chuyên gia tâm lý để được hỗ trợ đúng cách.</p>
-</details>
-
-<details>
-  <summary><strong>Khi nào lớp Live mở lại? Mua gói tại nhà rồi sau muốn học Live thì sao?</strong></summary>
-  <p>Lớp Live dự kiến mở lại tháng 1/2027. Mẹ đã mua Vượt Cạn Tại Nhà chỉ cần đóng thêm 1.400.000đ để lên Hành Trình Trọn Vẹn – toàn bộ 3.300.000đ đã đóng được trừ 100%. <a href="https://www.facebook.com/ngoclinhdnl/">Nhắn Linh</a> để được báo khi lớp mở.</p>
-</details>
-
-<details>
-  <summary><strong>Khoá học hoạt động như thế nào?</strong></summary>
-  <ul>
-    <li>Gần 40 video bài giảng & bài tập, tài liệu PDF tải về, truy cập trong 1 năm.</li>
-    <li>Mẹ được tư vấn kế hoạch tập ngay từ đầu khoá, để biết nên tập trung vào gì.</li>
-    <li>Linh trả lời riêng mỗi tuần trong 12 tuần (gói Vượt Cạn Tại Nhà).</li>
-  </ul>
-</details>
-
-<details>
-  <summary><strong>Cam kết từ giáo viên</strong></summary>
-  <p>Khi bạn chọn tham gia Yoga Bầu Vượt Cạn, mình không chỉ là giáo viên – mình là người bạn đồng hành trên hành trình chuẩn bị cơ thể cho ngày vượt cạn.</p>
-  <p>Mình cam kết:</p>
-  <ul>
-    <li>Điều chỉnh bài tập phù hợp với cơ thể bạn.</li>
-    <li>Trả lời riêng, rõ ràng mỗi câu hỏi về cơ thể và bài tập trong thời gian đồng hành.</li>
-    <li>Tôn trọng lựa chọn của bạn và giúp bạn tự tin với quyết định đó.</li>
-    <li>Hoàn tiền trong 7 ngày nếu mẹ thấy khoá học không phù hợp.</li>
-  </ul>
-  <p>Vì mình tin vào bạn, vào sức mạnh kỳ diệu bên trong mỗi người mẹ – sức mạnh đôi khi chỉ cần một ai đó nhắc nhẹ để được đánh thức.</p>
-</details>
-
-## Nhóm Facebook Bầu & Sau Sinh
-
-Mình giải đáp nhiều câu hỏi của các mẹ bầu & mẹ sau sinh trong nhóm, tham Gia Nhóm Yoga Trước & Sau Sinh bằng cách trả lời 3 câu hỏi ngắn.
-[Tham Gia Nhóm](https://www.facebook.com/groups/yogabau.linhanh){: .btn .btn-tertiary style="margin:0.5em;padding:0.6em 1.2em;background:#301D10;color:white;border-radius:0;text-decoration:none;"}
-
-## Ngoài Ra, Bạn Có Thể Học Thử Khoá Học - Mình Trích 1 Số Bài Học Ở Dưới Đây Mà Mình Để Trên YouTube
+Mình trích 2 bài trong khóa để mẹ xem trước. Xem thêm trên [YouTube Yoga cùng Linh Anh](https://www.youtube.com/@yogacunglinhanh-noibanketn8829).
 
 ### Cơ Chế Sinh Thường Giúp Bạn Chuẩn Bị Cơ Thể Tốt Nhất
 
@@ -398,10 +242,63 @@ Mình giải đáp nhiều câu hỏi của các mẹ bầu & mẹ sau sinh tron
 
 {% include youtube_embed.html id="PdqnI9-HSHk" %}
 
-### 1 Thứ Mẹ Bầu Ước Đã Mang Theo Khi Đi Đẻ
+## Câu Hỏi Thường Gặp (FAQ)
 
-{% include youtube_embed.html id="N3oQ9w_OLeY" %}
+<details>
+  <summary><strong>Không có lớp live thì Linh đồng hành thế nào?</strong></summary>
+  <p>Mẹ quay clip 1–2 phút gửi qua Zalo hoặc Messenger, Linh xem và chỉnh tư thế riêng cho mẹ. Mẹ cũng hỏi Linh trong nhóm bất cứ lúc nào.</p>
+</details>
 
-### "Nhắc lại, đây không chỉ là khoá Yoga bầu. Bạn sẽ có được vô cùng nhiều kiến thức hữu ích khác ngoài Yoga. Mình gọi nó là khoá sinh nở thì đúng hơn :)"
+<details>
+  <summary><strong>Mình đang ở tuần 30+, có quá muộn không?</strong></summary>
+  <p>Không. Tam cá nguyệt 3 chính là lúc cần giãn cơ sàn chậu và mở khớp. Linh sẽ gợi ý mẹ ưu tiên bài nào trước. Phần còn lại mẹ dùng cho giai đoạn sau sinh.</p>
+</details>
 
-- Mẹ Phương Hoàng, sinh lần đầu 35 Tuổi.
+<details>
+  <summary><strong>Có rất nhiều video yoga bầu miễn phí, sao phải học khóa này?</strong></summary>
+  <p>Video miễn phí dành cho tất cả mọi người nên không nói được động tác nào mẹ nên bỏ hoặc giữ. Xem bảng 7 tiêu chuẩn ở trên.</p>
+</details>
+
+<details>
+  <summary><strong>Tuần nào mình bận, không tập được thì sao?</strong></summary>
+  <p>Mẹ tập tiếp theo lộ trình khi rảnh. Thư Viện có bài ngắn cho những ngày mệt, và mẹ truy cập được trong 1 năm.</p>
+</details>
+
+<details>
+  <summary><strong>Mình có vấn đề sức khỏe thai kỳ, có tập được không?</strong></summary>
+  <p>Mẹ hỏi bác sĩ trước khi bắt đầu. Sau đó nhắn Linh tình trạng của mình, Linh sẽ gợi ý bài phù hợp và động tác nên tránh.</p>
+</details>
+
+<details>
+  <summary><strong>Cam kết từ giáo viên</strong></summary>
+  <p>Khi bạn chọn tham gia Yoga Bầu Vượt Cạn, mình không chỉ là giáo viên, mình là người bạn đồng hành trên hành trình chuẩn bị cơ thể cho ngày vượt cạn.</p>
+  <p>Mình cam kết:</p>
+  <ul>
+    <li>Điều chỉnh bài tập phù hợp với cơ thể bạn.</li>
+    <li>Trả lời riêng, rõ ràng mỗi câu hỏi về cơ thể và bài tập trong thời gian đồng hành.</li>
+    <li>Tôn trọng lựa chọn của bạn và giúp bạn tự tin với quyết định đó.</li>
+    <li>Hoàn tiền trong 7 ngày nếu mẹ thấy khóa học không phù hợp.</li>
+  </ul>
+  <p>Vì mình tin vào bạn, vào sức mạnh kỳ diệu bên trong mỗi người mẹ, sức mạnh đôi khi chỉ cần một ai đó nhắc nhẹ để được đánh thức.</p>
+</details>
+
+## Nhóm Facebook Bầu & Sau Sinh
+
+Mình giải đáp nhiều câu hỏi của các mẹ bầu & mẹ sau sinh trong nhóm. Tham gia Nhóm Yoga Trước & Sau Sinh bằng cách trả lời 3 câu hỏi ngắn.
+
+[Tham Gia Nhóm](https://www.facebook.com/groups/yogabau.linhanh){: .btn .btn-tertiary style="margin:0.5em;padding:0.6em 1.2em;background:#301D10;color:white;border-radius:0;text-decoration:none;"}
+
+## 🌟 Mỗi tuần mẹ tập là thêm một tuần cơ thể khỏe hơn, tinh thần vững vàng hơn
+
+Khả năng sinh nhẹ nhàng bắt đầu từ những gì mẹ làm bây giờ, không phải lúc bước vào phòng sinh.
+
+<div style="text-align: center;">
+  <a href="https://forms.gle/hJuC49WYqPv39qcS7"
+     style="display: inline-block; margin: 0.5em; padding: 0.6em 1.2em;
+            background-color: #5fad8e; color:white; border-radius: 0;
+            text-decoration: none; font-weight: bold;">
+    Đăng Ký Hành Trình Trọn Vẹn
+  </a>
+</div>
+
+[Nhắn Tin Hỏi Linh](https://www.facebook.com/ngoclinhdnl/){: .btn .btn-tertiary style="margin:0.5em;padding:0.6em 1.2em;background:#301D10;color:white;border-radius:0;text-decoration:none;"}
