@@ -202,11 +202,11 @@ Bài TEST giúp mẹ biết mình cần tìm hiểu và luyện tập thêm đi�
 ## Lớp Live: Đang Nhận Đăng Ký Quan Tâm
 
 Mẹ muốn tập trực tiếp cùng Linh? Lớp Live nhóm nhỏ (dưới 6 người) sẽ mở khi đủ người đăng ký. Khung giờ dự kiến: sáng Chủ Nhật, 10:30 giờ Sydney, 7:30 giờ Việt Nam.
-
+- Học phí Lớp Live dự kiến: 4.700.000đ. Mẹ đã mua Hành Trình Trọn Vẹn chỉ cần đóng thêm 1.200.000đ khi lớp mở, toàn bộ 3.500.000đ đã đóng được trừ 100%.
 - Mẹ đã mua Hành Trình Trọn Vẹn hoặc Khóa 101 được ưu tiên chỗ và chỉ trả phần chênh lệch.
 - Đăng ký quan tâm không mất phí. Linh sẽ nhắn khi lớp mở.
 
-[Đăng Ký Quan Tâm Lớp Live](https://www.facebook.com/ngoclinhdnl/){: .btn .btn-tertiary style="margin:0.5em;padding:0.6em 1.2em;background:#301D10;color:white;border-radius:0;text-decoration:none;"}
+[Đăng Ký Quan Tâm Lớp Live]([https://forms.gle/1KKagRcXpQeZGVec9](https://forms.gle/1KKagRcXpQeZGVec9))){: .btn .btn-tertiary style="margin:0.5em;padding:0.6em 1.2em;background:#301D10;color:white;border-radius:0;text-decoration:none;"}
 
 ## Chia Sẻ Từ Các Học Viên Cũ
 
