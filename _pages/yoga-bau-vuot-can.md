@@ -242,8 +242,6 @@ Bài TEST giúp mẹ biết mình cần tìm hiểu và luyện tập thêm đi�
 
 ## Lớp Live: Đang Nhận Đăng Ký Quan Tâm
 
-{% include youtube_embed.html id="vBfA8KEwE5M" %}
-
 Mẹ muốn tập trực tiếp cùng Linh? Lớp Live nhóm nhỏ (dưới 6 người) sẽ mở trong mấy tháng. 
 - Học phí Lớp Live dự kiến: 4.700.000đ. Mẹ đã mua Hành Trình Trọn Vẹn chỉ cần đóng thêm 1.200.000đ khi lớp mở, toàn bộ 3.500.000đ đã đóng được trừ 100%.
 - Mẹ đã mua Khóa 101 cũng được ưu tiên chỗ và chỉ trả phần chênh lệch.
@@ -253,7 +251,7 @@ Mẹ muốn tập trực tiếp cùng Linh? Lớp Live nhóm nhỏ (dưới 6 ng
 
 ## Chia Sẻ Từ Các Học Viên Cũ
 
-{% include youtube_embed.html id="[v=-oOB5mA42Jc]" %}
+{% include youtube_embed.html id="-oOB5mA42Jc" %}
 {% include testimonial_slider.html images=page.testimonial_images %}
 
 ## Về Linh
