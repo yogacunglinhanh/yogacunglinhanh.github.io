@@ -39,12 +39,31 @@ yoga-bau-vuot-can-thu-ngo:
 
 yoga-bau-vuot-can-nen-tang:
   - image_path: /assets/images/courses/yoga-bau-vuot-can-week1.jpg
-    alt: "Nền Tảng Cơ Thể & Triệu Chứng Bầu"
-    title: "Nền Tảng Cơ Thể & Triệu Chứng Bầu"
+    alt: "Phần 1: Nền Tảng Cơ Thể & Triệu Chứng Bầu"
+    title: "Phần 1: Nền Tảng Cơ Thể & Triệu Chứng Bầu"
     excerpt: >-
+      <li>Lộ trình 12 tuần, mỗi tuần ít nhất 2 bài tập. Còn ít hơn 12 tuần? Linh chọn các bài ưu tiên, bài chưa kịp tập mẹ dùng tiếp sau sinh.</li>
       <li>Cách tập Yoga an toàn theo từng giai đoạn thai kỳ.</li>
-      <li>Lưu ý sinh hoạt hàng ngày, cách đi đứng ngồi giúp giảm đau lưng, phù nề, chuột rút.</li>
+      <li>Cách đi đứng ngồi hằng ngày giúp giảm đau lưng, phù nề, chuột rút.</li>
       <li>Bài tập riêng cho các triệu chứng bầu: đau lưng, phù chân, khó ngủ, tiểu đêm.</li>
+      <li>Cơ sàn chậu, mở khớp háng, tăng sức mạnh bụng, mông, chân, tập với bóng yoga.</li>
+yoga-bau-vuot-can-may-do:
+  - image_path: /assets/images/courses/yoga-bau-vuot-can-may-do.jpg
+    alt: "Phần 2: Lộ Trình May Đo Theo Sức Khoẻ Của Mẹ"
+    title: "Phần 2: Lộ Trình May Đo Theo Sức Khoẻ Của Mẹ"
+    excerpt: >-
+      <li>Mẹ chia sẻ sức khoẻ qua form đăng ký: tuần thai, triệu chứng, lời dặn của bác sĩ.</li>
+      <li>Linh nhắn tin hoặc gọi 15 phút để hiểu rõ tình hình của mẹ.</li>
+      <li>Linh chọn bài trọng tâm cho mẹ trong những tuần tới.</li>
+      <li>Khi sức khoẻ thay đổi (đau lưng hơn, phù chân, ngôi thai chưa thuận…), Linh điều chỉnh lại bài tập.</li>
+yoga-bau-vuot-can-sua-tu-the:
+  - image_path: /assets/images/courses/yoga-bau-vuot-can-sua-tu-the.jpg
+    alt: "Linh Sửa Tư Thế Qua Zalo/Messenger"
+    title: "Linh Sửa Tư Thế Qua Zalo/Messenger"
+    excerpt: >-
+      <li>Mẹ quay clip 1–2 phút động tác còn phân vân, gửi cho Linh.</li>
+      <li>Linh phản hồi trong 24–48 giờ: chỗ cần chỉnh, động tác nên bỏ hay giữ với tình trạng của mẹ.</li>
+      <li>Mẹ gửi câu hỏi thắc mắc xuyên suốt thời gian học.</li>
 yoga-bau-vuot-can-sau-sinh:
   - image_path: /assets/images/courses/yoga-bau-vuot-can-module5.jpeg
     alt: "Chăm Sóc & Hồi Phục Sau Sinh"
@@ -136,32 +155,11 @@ Mỗi cuộc sinh diễn ra một cách khác nhau, và có những điều khô
 <summary style="cursor:pointer; border:2px solid #5fad8e; background:#f3f8f5; padding:0.8em 1em;"><span style="font-size:1.4em;">🗺️</span> <strong>1. Lộ Trình May Đo</strong><br><span style="font-size:0.85em;">12 tuần tập, chọn bài theo sức khoẻ của mẹ sau buổi trao đổi 15 phút với Linh</span></summary>
 <div markdown="1" style="border:2px solid #5fad8e; border-top:none; padding:1em;">
 
-Không có 2 thai kỳ nào giống nhau. Vì vậy khoá học có lộ trình sẵn, nhưng bài tập trọng tâm của mỗi mẹ thay đổi linh hoạt theo tình hình sức khoẻ của chính mẹ:
-
-1. **Mẹ chia sẻ tình hình sức khoẻ** chi tiết qua form đăng ký: tuần thai, triệu chứng, lời dặn của bác sĩ.
-2. **Linh nhắn tin hoặc gọi điện 15 phút** để hiểu rõ tình hình của mẹ.
-3. **Linh chọn những bài cần tập trung, cần điều chỉnh** cho mẹ trong những tuần tới.
-4. **Lộ trình thay đổi theo mẹ.** Khi sức khoẻ của mẹ thay đổi, ví dụ đau lưng nhiều hơn, phù chân, ngôi thai chưa thuận, Linh điều chỉnh lại bài tập cho mẹ, xuyên suốt khoá học.
-
-#### Hai lộ trình theo tuần thai
-
-Nghiên cứu quốc tế cho thấy mẹ bầu cần tập ít nhất 2 lần mỗi tuần, trong ít nhất 12 tuần, để cảm nhận được thay đổi của cơ thể và có lợi ích tích cực đến việc sinh nở. Nếu mẹ còn ít hơn 12 tuần cũng không sao: **Linh chọn các bài ưu tiên cho mẹ. Những bài chưa kịp tập, mẹ dùng tiếp sau sinh.** Tuỳ xem mẹ ở giai đoạn nào, mình có 2 lộ trình cùng giá:
-
-| | Lộ trình 12 tuần | Lộ trình nước rút |
-| --- | --- | --- |
-| Dành cho mẹ bắt đầu | Trước tuần 28 | Từ tuần 28 đến 34 |
-| Bài trọng tâm | Linh chọn sau buổi trao đổi 15 phút, điều chỉnh theo sức khoẻ của mẹ | Linh chọn các bài ưu tiên sau buổi trao đổi 15 phút, điều chỉnh theo sức khoẻ của mẹ |
-| Những tuần đầu | Xây nền: tư thế, hơi thở, sức mạnh, cơ sàn chậu | 2 tuần xử lý triệu chứng: đau lưng, phù chân, khó ngủ |
-| Những tuần sau | Mở khớp, giãn cơ sàn chậu, kỹ thuật phòng sinh | Tập trung giãn cơ sàn chậu & kĩ thuật phòng sinh |
-| Sau sinh | Bài tập 3 tháng đầu sau sinh | Bài tập 3 tháng đầu sau sinh, và những bài chưa kịp tập trước sinh |
-
-Trong cả hai lộ trình:
-
-- Mỗi tuần ít nhất 2 bài tập, có bài ngắn cho ngày mệt và bài dài cho ngày có thời gian
-- Cơ sàn chậu, mở khớp háng, tăng sức mạnh bụng, mông, chân, tập với bóng yoga
-- Bài nào dùng được cả sau sinh Linh có nói trong bài tập, để mẹ biết mình đang tập cho cả hai giai đoạn
+Khoá học có lộ trình sẵn giúp mẹ có nền tảng vững vàng, nhưng đồng thời cũng được thay đổi linh hoạt theo tình trạng sức khoẻ của mẹ.
 
 {% include feature_row id="yoga-bau-vuot-can-nen-tang" type="left" %}
+
+{% include feature_row id="yoga-bau-vuot-can-may-do" type="left" %}
 
 </div>
 </details>
@@ -170,11 +168,9 @@ Trong cả hai lộ trình:
 <summary style="cursor:pointer; border:2px solid #5fad8e; background:#f3f8f5; padding:0.8em 1em;"><span style="font-size:1.4em;">💬</span> <strong>2. Linh Sửa Tư Thế</strong><br><span style="font-size:0.85em;">Gửi clip 1–2 phút qua Zalo/Messenger, Linh chỉnh riêng cho mẹ suốt khoá học</span></summary>
 <div markdown="1" style="border:2px solid #5fad8e; border-top:none; padding:1em;">
 
-- Mẹ quay clip 1–2 phút động tác còn phân vân, gửi cho Linh
-- Linh phản hồi trong 24–48 giờ, chỉ rõ chỗ cần chỉnh và động tác nên bỏ hoặc giữ với tình trạng của mẹ
-- Mẹ gửi câu hỏi thắc mắc xuyên suốt thời gian học
+Không phải động tác nào cũng hợp với mọi mẹ. Ví dụ, nếu đến tuần 34 bé chưa quay đầu, squat có thể khiến bé khó quay hơn. Vì vậy Linh xem và chỉnh riêng cho từng mẹ, điều video YouTube không làm được.
 
-**Ví dụ:** Không phải ai cũng nên squat. Nếu đến tuần 34 bé chưa quay đầu, squat có thể khiến bé khó quay hơn. Đây là điều video YouTube không thể nói riêng với mẹ.
+{% include feature_row id="yoga-bau-vuot-can-sua-tu-the" type="left" %}
 
 > "Điều khiến tớ yêu thích, trân trọng nhất là sự chu đáo, nhẹ nhàng và quan tâm đến học viên… Có lẽ do Linh đã trải nghiệm toàn bộ quá trình sinh nở, tập luyện, làm mẹ nên Linh hiểu và suy nghĩ chi tiết, chỉn chu cho học viên."
 >
@@ -204,11 +200,6 @@ Những kỹ thuật mẹ dùng trong phòng sinh, và mọi thứ mẹ cần ch
 
 Những ngày đầu sau sinh, mẹ ngủ còn không đủ, khó mà học thêm điều gì mới. Vì vậy trong lúc tập cho ngày sinh, Linh dạy luôn những tư thế và cách thở mẹ sẽ cần ngay sau sinh. Như thế, đến lúc cần, cơ thể mẹ đã quen, mẹ chỉ việc làm theo.
 
-- Thở phối hợp với chuyển động khi tập ngồi dậy, tập đi lại
-- Dáng cây cầu và các bài nhẹ cho lưng, vai
-- Cơ sàn chậu, cơ bụng: tập lại đúng và an toàn khi bác sĩ cho phép
-- Dùng được dù mẹ sinh thường hay sinh mổ
-
 {% include feature_row id="yoga-bau-vuot-can-sau-sinh" type="left" %}
 
 > "Trải nghiệm hồi phục tập ngồi dậy, tập đi lại rất cần học cách thở đúng bạn ạ. Để ý thở để phối hợp nhịp nhàng với chuyển động tay chân. May quá trước khi đi sinh tớ học khóa yoga của bạn, và mấy buổi cuối luyện thở và dáng cây cầu nữa. Rất hữu ích bạn ạ."
@@ -231,7 +222,7 @@ Dưới đây là 7 tiêu chuẩn Linh dùng để đánh giá một lớp yoga 
 | 3. Mở khớp háng để bé dễ xuống | Có | Có |
 | 4. Tăng sức mạnh bụng, mông, chân | Hiếm | Có, giúp đỡ đau lưng và rặn dễ hơn |
 | 5. Bài riêng cho triệu chứng bầu | Rải rác, phải tự tìm | Có sẵn trong lộ trình |
-| 6. Tập với bóng yoga | Ít | Có |
+| 6. Bài tập giúp mẹ chuẩn bị phục hồi sau sinh | Hiếm, thường tách riêng thành khoá sau sinh | Có, mẹ tập quen từ lúc bầu để dùng ngay sau sinh |
 | 7. Củng cố tinh thần, niềm tin vào cơ thể | Không có người đồng hành | Thiền, thở, và Linh đồng hành suốt 12 tuần |
 
 Mình không cần tập nhiều bài. Mình chỉ cần tập Đúng, Đủ và Đều.
