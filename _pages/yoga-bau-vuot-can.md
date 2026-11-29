@@ -9,11 +9,11 @@ yoga-bau-vuot-can-intro:
     alt: "Yoga Bầu Vượt Cạn: Hành Trình Trọn Vẹn"
     title: "Yoga Bầu Vượt Cạn: Hành Trình Trọn Vẹn"
     excerpt: >-
-      <strong>Đỡ đau mệt lúc mang bầu. Sinh nở ít can thiệp nhất có thể. Hồi phục sau sinh tốt dù sinh thường hay sinh mổ.</strong><br><br>
-      Một lần học, dùng cả hai lần: những gì mẹ tập cho giây phút sinh nở cũng là những gì mẹ cần để hồi phục trong những ngày đầu sau sinh.<br><br>
+      <strong>Giúp mẹ 1. Đỡ đau mệt lúc mang bầu 2.Sinh nở ít can thiệp nhất có thể. 3.Hồi phục sau sinh tốt dù sinh thường hay sinh mổ.</strong><br><br>
+      Những gì mẹ tập cho giây phút sinh nở cũng là những gì mẹ cần để hồi phục trong những ngày đầu sau sinh.n<br><br>
       • Lộ trình 12 tuần, hoặc lộ trình nước rút cho mẹ bắt đầu từ tuần 28<br>
-      • Quay clip 1–2 phút, Linh xem và chỉnh tư thế cho mẹ qua Zalo/Messenger<br>
-      • Trọn bộ Khóa Sinh Nở 101 đi kèm<br><br>
+      • Quay clip 1–2 phút, được chỉnh tư thế qua Zalo/Messenger<br>
+      • Trọn bộ Kĩ Thuật Sinh Nở 101<br><br>
     buttons:
       - label: "Đăng Ký Ngay"
         url: https://forms.gle/kGEvJtDMStKyrdqe6
@@ -114,12 +114,12 @@ Bạn đã tìm đến đúng chỗ :)
 
 ## Hành Trình Trọn Vẹn Gồm Gì
 
-Mỗi cuộc sinh diễn ra một cách khác nhau, và có những điều không ai quyết định trước được. Nhưng có những điều mẹ có thể chuẩn bị ngay trước phòng sinh và gói này tập trung vào đúng những điều đó:
+Mỗi cuộc sinh diễn ra một cách khác nhau, và có những điều không ai quyết định trước được, nhưng có những điều mẹ có thể chuẩn bị ngay trước phòng sinh. Khoá học này tập trung vào đúng những điều đó:
 
-- **Đỡ đau ngay khi đang bầu:** đau lưng, phù chân, chuột rút, khó ngủ, tiểu đêm
+- **Đỡ đau mệt ngay khi đang bầu:** đau lưng, phù chân, chuột rút, khó ngủ, tiểu đêm
 - **Giảm nguy cơ rách nặng:** cơ sàn chậu, tư thế rặn, chuẩn bị tầng sinh môn
-- **Hiểu các lựa chọn của mình:** Birth Action Plan, biết hỏi bác sĩ điều gì để cùng bác sĩ quyết định
-- **Hồi phục tốt dù sinh thường hay sinh mổ:** thở, ngồi dậy, đi lại, cơ sàn chậu, cơ bụng
+- **Hiểu các lựa chọn đi sinh của mình:** Birth Action Plan, biết hỏi bác sĩ điều gì để cùng bác sĩ quyết định
+- **Hồi phục tốt dù sinh thường hay sinh mổ:** thở, ngồi dậy, đi lại, cơ sàn chậu, cơ bụng, cổ vai gáy.
 
 ### 1. Thư Viện: chọn lộ trình theo tuần thai của mẹ
 
@@ -138,11 +138,11 @@ Trong cả hai lộ trình:
 - Cơ sàn chậu, mở khớp háng, tăng sức mạnh bụng, mông, chân, tập với bóng yoga
 - Bài nào dùng được cả sau sinh Linh có nói trong bài tập, để mẹ biết mình đang tập cho cả hai giai đoạn
 
-### 2. Linh sửa tư thế qua Zalo/Messenger
+### 2. Linh sửa tư thế/tư vấn qua Zalo/Messenger
 
 - Mẹ quay clip 1–2 phút động tác còn phân vân, gửi cho Linh
 - Linh phản hồi trong 24–48 giờ, chỉ rõ chỗ cần chỉnh và động tác nên bỏ hoặc giữ với tình trạng của mẹ
-- Mẹ gửi clip hàng tuần, suốt 12 tuần
+- Mẹ gửi câu hỏi thắc mắc xuyên suốt thời gian học 
 
 **Ví dụ:** Không phải ai cũng nên squat. Nếu đến tuần 34 bé chưa quay đầu, squat có thể khiến bé khó quay hơn. Đây là điều video YouTube không thể nói riêng với mẹ.
 
@@ -150,7 +150,7 @@ Trong cả hai lộ trình:
 >
 > *Mẹ bầu 28 tuần*
 
-### 3. Khóa Sinh Nở 101 (đầy đủ 5 module)
+### 3. Khóa Kĩ Thuật Sinh Nở 101 (đầy đủ 5 module)
 
 {% include feature_row id="yoga-bau-vuot-can-module1" type="left" %}
 
@@ -211,7 +211,7 @@ Bài TEST giúp mẹ biết mình cần tìm hiểu và luyện tập thêm đi�
 
 ## Mức Đầu Tư
 
-| | Khóa Sinh Nở 101 | Hành Trình Trọn Vẹn |
+| | Khóa Kĩ Thuật Sinh Nở 101 | Hành Trình Trọn Vẹn |
 | --- | --- | --- |
 | 5 module kiến thức sinh nở | ✅ | ✅ |
 | Lộ trình tập 12 tuần + bài sau sinh | ❌ | ✅ |
@@ -222,8 +222,8 @@ Bài TEST giúp mẹ biết mình cần tìm hiểu và luyện tập thêm đi�
 
 - Hỗ trợ chia 2 đợt thanh toán.
 - Hoàn tiền trong 7 ngày nếu mẹ thấy khóa học không phù hợp.
-- Đã mua Khóa 101? Nâng cấp chỉ trả phần chênh lệch.
-- Chưa tới 600.000đ mỗi tháng cho 6 tháng quan trọng nhất: 3 tháng cuối thai kỳ và 3 tháng đầu sau sinh.
+- Nếu mẹ đã mua Khóa Kĩ Thuật Sinh Nở mà muốn nâng cấp thì chỉ trả phần chênh lệch.
+- Chưa tới 600.000đ mỗi tháng cho 6 tháng nhiều biến đổi nhất của thai kì, 3 tháng cuối thai kỳ và 3 tháng đầu sau sinh.
 
 <div style="text-align: center;">
   <a href="https://forms.gle/kGEvJtDMStKyrdqe6"
@@ -236,10 +236,11 @@ Bài TEST giúp mẹ biết mình cần tìm hiểu và luyện tập thêm đi�
 
 ## Lớp Live: Đang Nhận Đăng Ký Quan Tâm
 
-Mẹ muốn tập trực tiếp cùng Linh? Lớp Live nhóm nhỏ (dưới 6 người) sẽ mở trong mấy tháng. 
+Nếu mẹ muốn tập trực tiếp cùng Linh, đăng ký Lớp Live nhóm nhỏ (dưới 6 người).
 - Học phí Lớp Live dự kiến: 4.700.000đ. Mẹ đã mua Hành Trình Trọn Vẹn chỉ cần đóng thêm 1.200.000đ khi lớp mở, toàn bộ 3.500.000đ đã đóng được trừ 100%.
 - Mẹ đã mua Khóa 101 cũng được ưu tiên chỗ và chỉ trả phần chênh lệch.
-- Đăng ký quan tâm không mất phí. Linh sẽ nhắn khi lớp mở.
+- Đăng ký quan tâm lớp không mất phí.
+- Linh sẽ nhắn khi lớp mở.
 
 [Đăng Ký Quan Tâm Lớp Live](https://forms.gle/kGEvJtDMStKyrdqe6){: .btn .btn-tertiary style="margin:0.5em;padding:0.6em 1.2em;background:#301D10;color:white;border-radius:0;text-decoration:none;"}
 
@@ -276,9 +277,9 @@ Mình trích 2 bài trong khóa để mẹ xem trước. Xem thêm trên [YouTub
 
 {% include youtube_embed.html id="r3JQpm1FVyQ" %}
 
-### Tư Thế Ngồi Hằng Ngày Của Mẹ Bầu Để Tránh Rặn Đẻ Kéo Dài
+### Bài Tập Yoga với Ghế cho Mẹ Bầu 3 Tháng Cuối
 
-{% include youtube_embed.html id="PdqnI9-HSHk" %}
+{% include youtube_embed.html id="v=ZUAlgfr2H6Q" %}
 
 ## Câu Hỏi Thường Gặp (FAQ)
 
