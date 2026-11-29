@@ -53,7 +53,6 @@ yoga-bau-vuot-can-module2:
       <li>Khi nào nên đến bệnh viện.</li>
       <li>Trải nghiệm đi đẻ thật.</li>
       <li>Birth Action Plan & bản PDF mẫu.</li>
-      <li>Cách chọn bác sĩ & bệnh viện từ trải nghiệm bản thân.</li>
       <li>Đồ chuẩn bị đi sinh cho mẹ.</li>
 yoga-bau-vuot-can-module3:
   - image_path: /assets/images/courses/yoga-bau-vuot-can-module3.png
