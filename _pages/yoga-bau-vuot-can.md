@@ -123,42 +123,18 @@ Bạn đã tìm đến đúng chỗ :)
 
 ## Hành Trình Trọn Vẹn Gồm Gì
 
-4 trụ cột, bấm vào từng ô để xem chi tiết:
-
-<div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(200px, 1fr)); gap:1em; margin:1em 0 1.5em;">
-  <a href="#tru-cot-1" style="display:block; border:2px solid #5fad8e; background:#f3f8f5; padding:1em; text-decoration:none; color:inherit;">
-    <div style="font-size:1.8em; line-height:1.2;">🗺️</div>
-    <strong>1. Lộ Trình May Đo</strong><br>
-    <span style="font-size:0.85em;">12 tuần tập, chọn bài theo sức khoẻ của mẹ sau buổi trao đổi 15 phút với Linh</span>
-  </a>
-  <a href="#tru-cot-2" style="display:block; border:2px solid #5fad8e; background:#f3f8f5; padding:1em; text-decoration:none; color:inherit;">
-    <div style="font-size:1.8em; line-height:1.2;">💬</div>
-    <strong>2. Linh Sửa Tư Thế</strong><br>
-    <span style="font-size:0.85em;">Gửi clip 1–2 phút qua Zalo/Messenger, Linh chỉnh riêng cho mẹ suốt khoá học</span>
-  </a>
-  <a href="#tru-cot-3" style="display:block; border:2px solid #5fad8e; background:#f3f8f5; padding:1em; text-decoration:none; color:inherit;">
-    <div style="font-size:1.8em; line-height:1.2;">🌸</div>
-    <strong>3. Kĩ Thuật Sinh Nở 101</strong><br>
-    <span style="font-size:0.85em;">Thở, cơ sàn chậu, squat, thiền, âm thanh, và mọi thứ cần chuẩn bị đi sinh</span>
-  </a>
-  <a href="#tru-cot-4" style="display:block; border:2px solid #5fad8e; background:#f3f8f5; padding:1em; text-decoration:none; color:inherit;">
-    <div style="font-size:1.8em; line-height:1.2;">🌱</div>
-    <strong>4. Hồi Phục Sau Sinh</strong><br>
-    <span style="font-size:0.85em;">Thở, ngồi dậy, đi lại, cơ sàn chậu, cơ bụng, dù sinh thường hay sinh mổ</span>
-  </a>
-</div>
-
-<p style="text-align:center; font-size:0.9em;">🎁 Kèm theo: Nhóm các mẹ cùng khoá để hỏi đáp, chia sẻ với Linh</p>
-
-Mỗi cuộc sinh diễn ra một cách khác nhau, và có những điều không ai quyết định trước được, nhưng có những điều mẹ có thể chuẩn bị ngay trước phòng sinh. 4 trụ cột trên giúp mẹ:
+Mỗi cuộc sinh diễn ra một cách khác nhau, và có những điều không ai quyết định trước được, nhưng có những điều mẹ có thể chuẩn bị ngay trước phòng sinh. 4 trụ cột dưới đây giúp mẹ:
 
 - **Đỡ đau mệt ngay khi đang bầu:** đau lưng, phù chân, chuột rút, khó ngủ, tiểu đêm
 - **Giảm nguy cơ rách nặng:** cơ sàn chậu, tư thế rặn, chuẩn bị tầng sinh môn
 - **Hiểu các lựa chọn đi sinh của mình:** Birth Action Plan, biết hỏi bác sĩ điều gì để cùng bác sĩ quyết định
 - **Hồi phục tốt dù sinh thường hay sinh mổ:** thở, ngồi dậy, đi lại, cơ sàn chậu, cơ bụng, cổ vai gáy.
 
-### 1. Lộ trình may đo theo sức khoẻ của mẹ
-{: #tru-cot-1}
+**4 trụ cột** của Hành Trình Trọn Vẹn, bấm vào từng mục để xem chi tiết:
+
+<details markdown="1" id="tru-cot-1" open style="margin:0.8em 0;">
+<summary style="cursor:pointer; border:2px solid #5fad8e; background:#f3f8f5; padding:0.8em 1em;"><span style="font-size:1.4em;">🗺️</span> <strong>1. Lộ Trình May Đo</strong><br><span style="font-size:0.85em;">12 tuần tập, chọn bài theo sức khoẻ của mẹ sau buổi trao đổi 15 phút với Linh</span></summary>
+<div markdown="1" style="border:2px solid #5fad8e; border-top:none; padding:1em;">
 
 Không có 2 thai kỳ nào giống nhau. Vì vậy khoá học có lộ trình sẵn, nhưng bài tập trọng tâm của mỗi mẹ thay đổi linh hoạt theo tình hình sức khoẻ của chính mẹ:
 
@@ -187,8 +163,12 @@ Trong cả hai lộ trình:
 
 {% include feature_row id="yoga-bau-vuot-can-nen-tang" type="left" %}
 
-### 2. Linh sửa tư thế/tư vấn qua Zalo/Messenger suốt khoá học
-{: #tru-cot-2}
+</div>
+</details>
+
+<details markdown="1" id="tru-cot-2" style="margin:0.8em 0;">
+<summary style="cursor:pointer; border:2px solid #5fad8e; background:#f3f8f5; padding:0.8em 1em;"><span style="font-size:1.4em;">💬</span> <strong>2. Linh Sửa Tư Thế</strong><br><span style="font-size:0.85em;">Gửi clip 1–2 phút qua Zalo/Messenger, Linh chỉnh riêng cho mẹ suốt khoá học</span></summary>
+<div markdown="1" style="border:2px solid #5fad8e; border-top:none; padding:1em;">
 
 - Mẹ quay clip 1–2 phút động tác còn phân vân, gửi cho Linh
 - Linh phản hồi trong 24–48 giờ, chỉ rõ chỗ cần chỉnh và động tác nên bỏ hoặc giữ với tình trạng của mẹ
@@ -200,8 +180,12 @@ Trong cả hai lộ trình:
 >
 > *Mẹ bầu 28 tuần*
 
-### 3. Kĩ Thuật Sinh Nở 101 (trọn bộ)
-{: #tru-cot-3}
+</div>
+</details>
+
+<details markdown="1" id="tru-cot-3" style="margin:0.8em 0;">
+<summary style="cursor:pointer; border:2px solid #5fad8e; background:#f3f8f5; padding:0.8em 1em;"><span style="font-size:1.4em;">🌸</span> <strong>3. Kĩ Thuật Sinh Nở 101</strong><br><span style="font-size:0.85em;">Thở, cơ sàn chậu, squat, thiền, âm thanh, và mọi thứ cần chuẩn bị đi sinh</span></summary>
+<div markdown="1" style="border:2px solid #5fad8e; border-top:none; padding:1em;">
 
 Những kỹ thuật mẹ dùng trong phòng sinh, và mọi thứ mẹ cần chuẩn bị trước ngày đi sinh. Phần này cũng được bán riêng cho mẹ không còn đủ thời gian tập lộ trình.
 
@@ -211,8 +195,12 @@ Những kỹ thuật mẹ dùng trong phòng sinh, và mọi thứ mẹ cần ch
 
 {% include feature_row id="yoga-bau-vuot-can-101-giam-dau" type="left" %}
 
-### 4. Hồi phục sau sinh: một lần học, dùng cả hai lần
-{: #tru-cot-4}
+</div>
+</details>
+
+<details markdown="1" id="tru-cot-4" style="margin:0.8em 0;">
+<summary style="cursor:pointer; border:2px solid #5fad8e; background:#f3f8f5; padding:0.8em 1em;"><span style="font-size:1.4em;">🌱</span> <strong>4. Hồi Phục Sau Sinh</strong><br><span style="font-size:0.85em;">Một lần học, dùng cả hai lần: thở, ngồi dậy, đi lại, cơ sàn chậu, cơ bụng, dù sinh thường hay sinh mổ</span></summary>
+<div markdown="1" style="border:2px solid #5fad8e; border-top:none; padding:1em;">
 
 Những ngày đầu sau sinh, mẹ ngủ còn không đủ, khó mà học thêm điều gì mới. Vì vậy trong lúc tập cho ngày sinh, Linh dạy luôn những tư thế và cách thở mẹ sẽ cần ngay sau sinh. Như thế, đến lúc cần, cơ thể mẹ đã quen, mẹ chỉ việc làm theo.
 
@@ -227,9 +215,10 @@ Những ngày đầu sau sinh, mẹ ngủ còn không đủ, khó mà học thê
 >
 > *Mẹ Hằng, 35 tuổi, sinh mổ lần đầu*
 
-### 🎁 Kèm theo: Nhóm các mẹ cùng khoá
+</div>
+</details>
 
-Hỏi đáp, chia sẻ với Linh và các mẹ đang ở cùng giai đoạn.
+<p style="text-align:center; font-size:0.9em;">🎁 Kèm theo: Nhóm các mẹ cùng khoá để hỏi đáp, chia sẻ với Linh và các mẹ đang ở cùng giai đoạn</p>
 
 ## Thế Nào Là Một Lớp Yoga Bầu Tốt Cho Sinh Nở?
 
