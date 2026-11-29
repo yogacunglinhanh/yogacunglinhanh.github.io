@@ -1,7 +1,7 @@
 ---
 layout: splash
 title: "Yoga Bầu Vượt Cạn: Hành Trình Trọn Vẹn"
-excerpt: "Đỡ đau hôm nay. Sinh nhẹ nhàng, ít can thiệp nhất có thể. Hồi phục tốt, dù sinh thường hay sinh mổ. Khoá yoga bầu online có Linh sửa tư thế riêng cho mẹ."
+excerpt: "Giúp mẹ Đỡ đau mệt lúc mang bầu. Sinh nở ít can thiệp nhất có thể. Hồi phục sau sinh tốt dù sinh thường hay sinh mổ. Có Linh sửa tư thế riêng cho mẹ."
 permalink: /khoa-hoc/yoga-bau-vuot-can/
 
 yoga-bau-vuot-can-intro:
@@ -9,8 +9,8 @@ yoga-bau-vuot-can-intro:
     alt: "Yoga Bầu Vượt Cạn: Hành Trình Trọn Vẹn"
     title: "Yoga Bầu Vượt Cạn: Hành Trình Trọn Vẹn"
     excerpt: >-
-      <strong>Đỡ đau hôm nay. Sinh nhẹ nhàng, ít can thiệp nhất có thể. Hồi phục tốt, dù sinh thường hay sinh mổ.</strong><br><br>
-      Một lần học, dùng cả hai lần: những gì mẹ tập cho ngày sinh cũng là những gì mẹ cần để ngồi dậy, đi lại và hồi phục trong những ngày đầu sau sinh.<br><br>
+      <strong>Đỡ đau mệt lúc mang bầu. Sinh nở ít can thiệp nhất có thể. Hồi phục sau sinh tốt dù sinh thường hay sinh mổ.</strong><br><br>
+      Một lần học, dùng cả hai lần: những gì mẹ tập cho giây phút sinh nở cũng là những gì mẹ cần để hồi phục trong những ngày đầu sau sinh.<br><br>
       • Lộ trình 12 tuần, hoặc lộ trình nước rút cho mẹ bắt đầu từ tuần 28<br>
       • Quay clip 1–2 phút, Linh xem và chỉnh tư thế cho mẹ qua Zalo/Messenger<br>
       • Trọn bộ Khóa Sinh Nở 101 đi kèm<br><br>
@@ -31,8 +31,8 @@ yoga-bau-vuot-can-thu-ngo:
     title: "Thư Ngỏ"
     excerpt: >-
       Chào bạn, mình là Linh.<br><br>
-      Mình sinh bé đầu lúc tuổi đã lớn 33 tuổi nhưng chỉ sau 2.5 tiếng từ khi cơn gò đến, bé đã ra. Mình không cần 1 chút can thiệp gì từ y tế ngay cả thuốc tê. Trong suốt thai kỳ của mình, mình cũng trộm vía ít đau lưng, ít phù chân, không tiểu đường thai kỳ...<br><br>
-      Có lẽ 1 phần chắc chắn là may mắn, nhưng 1 phần cũng chắc chắn là những thực hành, luyện tập mình đã làm từ ngay lúc mang bầu.<br><br>
+      Mình sinh bé đầu lúc tuổi đã lớn 33 tuổi nhưng chỉ sau 2.5 tiếng từ khi cơn gò đến, bé đã ra. Trộm vía, mình không cần 1 chút can thiệp gì từ y tế ngay cả thuốc tê. Trong suốt thai kỳ của mình, mình cũng ít đau lưng, ít phù chân, không tiểu đường thai kỳ...<br><br>
+      1 phần chắc chắn là may mắn, nhưng 1 phần cũng chắc chắn là những thực hành, luyện tập mình đã làm từ ngay lúc mang bầu.<br><br>
       Đó là lý do mình tạo ra **Yoga Bầu Vượt Cạn** để chia sẻ những thực hành trong giai đoạn mang bầu của mình cho các mẹ. Dù là mang thai tập đầu hay tập 2 hay 3, các mẹ sẽ được chuẩn bị kiến thức và bài tập kỹ lưỡng để giảm thiểu những triệu chứng mệt mỏi của bầu bí, cũng như giảm cái đau lúc sinh nở và hồi phục sau sinh.<br><br>
       ***Nếu bạn vẫn đang băn khoăn không biết bắt đầu từ đâu, hãy để mình đồng hành cùng bạn.***
 
@@ -92,10 +92,6 @@ testimonial_images:
     alt: "Yoga Bau Vuot Can Feedback 5"
   - src: "/assets/images/testimonials/yoga-bau-vuot-can-feedback6.png"
     alt: "Yoga Bau Vuot Can Feedback 6 - Me Hang, sinh mo lan dau"
-  - src: "/assets/images/testimonials/yoga-bau-vuot-can-feedback7.webp"
-    alt: "Yoga Bau Vuot Can Feedback 7 - Me bau 33 tuan"
-  - src: "/assets/images/testimonials/yoga-bau-vuot-can-feedback8.webp"
-    alt: "Yoga Bau Vuot Can Feedback 8 - Me bau 28 tuan"
 ---
 
 <!-- markdownlint-disable MD033 -->
@@ -105,13 +101,12 @@ testimonial_images:
 
 ## Bạn có phải là…
 
-- Mẹ từng nghe mẹ mình kể về một lần sinh rất đau, và không muốn câu chuyện đó lặp lại
 - Mẹ bầu lần đầu, muốn chuẩn bị kỹ nhưng không biết bắt đầu từ đâu
-- Mẹ đã tập yoga bầu trên YouTube, nhưng không chắc mình tập đúng chưa
+- Mẹ 30+ tuổi, lo cho sức khỏe của mình
 - Mẹ làm văn phòng, ngồi nhiều, đau lưng, phù chân
 - Mẹ bị tiểu đêm, són tiểu khi cười to, hắt hơi
-- Mẹ sợ đẻ đau, muốn tăng khả năng sinh thường
-- Mẹ 30+ tuổi, lo cho sức khỏe của mình
+- Mẹ từng nghe mẹ mình kể về một lần sinh rất đau, và không muốn câu chuyện đó lặp lại
+- Mẹ đã tập yoga bầu trên YouTube, nhưng không chắc mình tập đúng chưa
 - Mẹ bận, không theo được lớp có lịch cố định
 
 Bạn đã tìm đến đúng chỗ :)
@@ -120,7 +115,7 @@ Bạn đã tìm đến đúng chỗ :)
 
 ## Hành Trình Trọn Vẹn Gồm Gì
 
-Mỗi cuộc sinh diễn ra một cách khác nhau, và có những điều không ai quyết định trước được. Nhưng có những điều nằm trong tay mẹ, và gói này tập trung vào đúng những điều đó:
+Mỗi cuộc sinh diễn ra một cách khác nhau, và có những điều không ai quyết định trước được. Nhưng có những điều mẹ có thể chuẩn bị ngay trước phòng sinh và gói này tập trung vào đúng những điều đó:
 
 - **Đỡ đau ngay khi đang bầu:** đau lưng, phù chân, chuột rút, khó ngủ, tiểu đêm
 - **Giảm nguy cơ rách nặng:** cơ sàn chậu, tư thế rặn, chuẩn bị tầng sinh môn
@@ -129,20 +124,20 @@ Mỗi cuộc sinh diễn ra một cách khác nhau, và có những điều khô
 
 ### 1. Thư Viện: chọn lộ trình theo tuần thai của mẹ
 
-Nghiên cứu quốc tế cho thấy mẹ bầu cần tập ít nhất 2 lần mỗi tuần, trong ít nhất 12 tuần, để cảm nhận được thay đổi của cơ thể. Nhưng nhiều mẹ chỉ tìm đến yoga khi đã ở 10 tuần cuối và đau lưng, phù chân đã không chịu nổi. Vì vậy gói có 2 lộ trình, cùng một mức giá:
+Nghiên cứu quốc tế cho thấy mẹ bầu cần tập ít nhất 2 lần mỗi tuần, trong ít nhất 12 tuần, để cảm nhận được thay đổi của cơ thể và có lợi ích tích cực đến việc sinh nở. Tuỳ xem mẹ ở giai đoạn nào, mình có 2 lộ trình cùng giá
 
 | | Lộ trình 12 tuần | Lộ trình nước rút |
 | --- | --- | --- |
 | Dành cho mẹ bắt đầu | Trước tuần 28 | Từ tuần 28 đến 34 |
 | Những tuần đầu | Xây nền: tư thế, hơi thở, sức mạnh, cơ sàn chậu | 2 tuần xử lý triệu chứng: đau lưng, phù chân, khó ngủ |
-| Những tuần sau | Mở háng, giãn cơ sàn chậu, kỹ thuật phòng sinh | Chuyển thẳng sang mở háng, giãn cơ sàn chậu, kỹ thuật phòng sinh |
+| Những tuần sau | Mở khớp, giãn cơ sàn chậu, kỹ thuật phòng sinh | Tập trung giãn cơ sàn chậu & kĩ thuật phòng sinh |
 | Sau sinh | Bài tập 3 tháng đầu sau sinh | Bài tập 3 tháng đầu sau sinh |
 
 Trong cả hai lộ trình:
 
 - Mỗi tuần đủ bài để mẹ tập 2 lần, có bài ngắn cho ngày mệt và bài dài cho ngày có thời gian
 - Cơ sàn chậu, mở khớp háng, tăng sức mạnh bụng, mông, chân, tập với bóng yoga
-- Bài nào dùng được cả sau sinh đều được đánh dấu, để mẹ biết mình đang tập cho cả hai giai đoạn
+- Bài nào dùng được cả sau sinh Linh có nói trong bài tập, để mẹ biết mình đang tập cho cả hai giai đoạn
 
 ### 2. Linh sửa tư thế qua Zalo/Messenger
 
@@ -174,10 +169,10 @@ Hỏi đáp, chia sẻ với Linh và các mẹ đang ở cùng giai đoạn.
 
 ## Một Lần Học, Dùng Cả Hai Lần
 
-Những ngày đầu sau sinh, mẹ ngủ còn không đủ, khó mà học thêm điều gì mới. Vì vậy trong lúc tập cho ngày sinh, Linh dạy luôn những tư thế và cách thở mẹ sẽ cần ngay sau sinh. Đến lúc cần, cơ thể mẹ đã quen, mẹ chỉ việc làm theo.
+Những ngày đầu sau sinh, mẹ ngủ còn không đủ, khó mà học thêm điều gì mới. Vì vậy trong lúc tập cho ngày sinh, Linh dạy luôn những tư thế và cách thở mẹ sẽ cần ngay sau sinh. Như thế, đến lúc cần, cơ thể mẹ đã quen, mẹ chỉ việc làm theo.
 
 - Thở phối hợp với chuyển động khi tập ngồi dậy, tập đi lại
-- Dáng cây cầu và các bài nhẹ cho lưng, hông
+- Dáng cây cầu và các bài nhẹ cho lưng, vai
 - Cơ sàn chậu, cơ bụng: tập lại đúng và an toàn khi bác sĩ cho phép
 - Dùng được dù mẹ sinh thường hay sinh mổ
 
@@ -187,7 +182,7 @@ Những ngày đầu sau sinh, mẹ ngủ còn không đủ, khó mà học thê
 
 ## Thế Nào Là Một Lớp Yoga Bầu Tốt Cho Sinh Nở?
 
-Nhiều mẹ đến với Linh sau khi đã tập yoga bầu trên YouTube. Tập vậy vẫn tốt hơn không tập, nhưng đây là 7 tiêu chuẩn Linh dùng để đánh giá một lớp yoga bầu có thật sự chuẩn bị cho cuộc sinh hay không.
+Dưới đây là 7 tiêu chuẩn Linh dùng để đánh giá một lớp yoga bầu có thật sự chuẩn bị cho cuộc sinh hay không.
 
 | Tiêu chuẩn | Tự tập video trên mạng | Hành Trình Trọn Vẹn |
 | --- | --- | --- |
@@ -199,15 +194,15 @@ Nhiều mẹ đến với Linh sau khi đã tập yoga bầu trên YouTube. Tậ
 | 6. Tập với bóng yoga | Ít | Có |
 | 7. Củng cố tinh thần, niềm tin vào cơ thể | Không có người đồng hành | Thiền, thở, và Linh đồng hành suốt 12 tuần |
 
-Không cần tập nhiều bài. Cần tập đúng và đủ, trong thời gian mẹ có.
+Mình không cần tập nhiều bài. Mình chỉ cần tập Đúng, Đủ và Đều.
 
 ## Mẹ Nên Chọn Gói Nào?
 
 | Tuần thai hiện tại | Gói phù hợp | Mẹ tập trung vào |
 | --- | --- | --- |
-| Dưới 28 tuần | Hành Trình Trọn Vẹn, lộ trình 12 tuần | Xây nền sức mạnh và cơ sàn chậu từ sớm, đi đủ đến phòng sinh |
-| 28–34 tuần | Hành Trình Trọn Vẹn, lộ trình nước rút | Đỡ triệu chứng trước, rồi tập trung giãn cơ sàn chậu, mở háng, kỹ thuật phòng sinh |
-| Từ 34 tuần | Khóa Sinh Nở 101 | Kiến thức và kỹ thuật dùng ngay trong phòng sinh, có thể nâng cấp sau |
+| Dưới 28 tuần | Hành Trình Trọn Vẹn, lộ trình 12 tuần | Xây nền tảng sức mạnh và cơ sàn chậu từ sớm, rồi kỹ thuật phòng sinh và sau sinh |
+| 28–34 tuần | Hành Trình Trọn Vẹn, lộ trình nước rút | Giảm triệu chứng bầu trước, rồi tập trung giãn cơ sàn chậu, mở háng, kỹ thuật phòng sinh |
+| Từ 34 tuần | Khóa Sinh Nở 101 | Kiến thức và kỹ thuật dùng ngay trong phòng sinh, và sau sinh |
 
 ### TEST nhanh 3 phút: mẹ đã sẵn sàng cho sinh thường chưa?
 
@@ -295,7 +290,7 @@ Mình trích 2 bài trong khóa để mẹ xem trước. Xem thêm trên [YouTub
 
 <details>
   <summary><strong>Mình đang ở tuần 30+, có quá muộn không?</strong></summary>
-  <p>Không. Mẹ theo lộ trình nước rút: 2 tuần đầu xử lý triệu chứng cho đỡ đau, sau đó tập trung giãn cơ sàn chậu, mở khớp và kỹ thuật phòng sinh. Tam cá nguyệt 3 chính là lúc cần những điều này nhất. Phần còn lại mẹ dùng cho giai đoạn sau sinh.</p>
+  <p>Không. Mẹ theo lộ trình nước rút: 2 tuần đầu xử lý triệu chứng cho đỡ đau, sau đó tập trung giãn cơ sàn chậu, thở, và kỹ thuật phòng sinh. Tam cá nguyệt 3 chính là lúc cần những điều này nhất. Những kĩ thuật này mẹ có thể dùng cho giai đoạn sau sinh.</p>
 </details>
 
 <details>
@@ -310,17 +305,17 @@ Mình trích 2 bài trong khóa để mẹ xem trước. Xem thêm trên [YouTub
 
 <details>
   <summary><strong>Có rất nhiều video yoga bầu miễn phí, sao phải học khóa này?</strong></summary>
-  <p>Video miễn phí dành cho tất cả mọi người nên không nói được động tác nào mẹ nên bỏ hoặc giữ. Xem bảng 7 tiêu chuẩn ở trên.</p>
+  <p>Video miễn phí dành cho tất cả mọi người nên không nói được động tác nào mẹ nên bỏ hoặc giữ tuỳ vào tình trạng cơ thể của mẹ. Xem bảng 7 tiêu chuẩn ở trên.</p>
 </details>
 
 <details>
   <summary><strong>Tuần nào mình bận, không tập được thì sao?</strong></summary>
-  <p>Mẹ tập tiếp theo lộ trình khi rảnh. Thư Viện có bài ngắn cho những ngày mệt, và mẹ truy cập được trong 1 năm.</p>
+  <p>Mẹ tập tiếp theo lộ trình khi rảnh. Lộ trình tập có bài ngắn cho những ngày mệt, và mẹ truy cập được trong 1 năm.</p>
 </details>
 
 <details>
   <summary><strong>Mình có vấn đề sức khỏe thai kỳ, có tập được không?</strong></summary>
-  <p>Mẹ hỏi bác sĩ trước khi bắt đầu. Sau đó nhắn Linh tình trạng của mình, Linh sẽ gợi ý bài phù hợp và động tác nên tránh.</p>
+  <p>Mẹ hỏi bác sĩ trước khi bắt đầu. Sau đó mẹ hãy nhắn Linh tình trạng của mình, Linh sẽ gợi ý bài phù hợp và động tác nên tránh.</p>
 </details>
 
 <details>
