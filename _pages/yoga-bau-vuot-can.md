@@ -1,7 +1,7 @@
 ---
 layout: splash
 title: "Yoga Bầu Vượt Cạn: Hành Trình Trọn Vẹn"
-excerpt: "Giúp mẹ đỡ đau mệt lúc mang bầu. Sinh nở ít can thiệp nhất có thể. Hồi phục sau sinh tốt dù sinh thường hay sinh mổ. Có Linh sửa tư thế riêng cho mẹ."
+excerpt: "Giúp mẹ đỡ đau mệt lúc mang bầu. Chuẩn bị cho ngày sinh thường nhẹ nhàng, ít can thiệp nhất có thể. Hồi phục sau sinh tốt dù sinh thường hay sinh mổ. Có Linh sửa tư thế riêng cho mẹ."
 permalink: /khoa-hoc/yoga-bau-vuot-can/
 
 yoga-bau-vuot-can-intro:
@@ -9,8 +9,8 @@ yoga-bau-vuot-can-intro:
     alt: "Yoga Bầu Vượt Cạn: Hành Trình Trọn Vẹn"
     title: "Yoga Bầu Vượt Cạn: Hành Trình Trọn Vẹn"
     excerpt: >-
-      <strong>Giúp mẹ: 1. Đỡ đau mệt lúc mang bầu. 2. Sinh nở ít can thiệp nhất có thể. 3. Hồi phục sau sinh tốt dù sinh thường hay sinh mổ.</strong><br><br>
-      Những gì mẹ tập cho giây phút sinh nở cũng là những gì mẹ cần để hồi phục trong những ngày đầu sau sinh.<br><br>
+      <strong>Giúp mẹ: 1. Đỡ đau mệt lúc mang bầu. 2. Chuẩn bị cho ngày sinh thường nhẹ nhàng, ít can thiệp nhất có thể. 3. Hồi phục sau sinh tốt dù sinh thường hay sinh mổ.</strong><br><br>
+      Khoá học trang bị cho mẹ một <strong>bộ công cụ giảm đau tự nhiên</strong>: thở, tư thế, chuyển động, thiền, âm thanh. Mẹ mang theo mọi lúc mọi nơi, lúc bầu, lúc sinh và sau sinh, để biết mình cần làm gì và không hoảng loạn.<br><br>
       • Trao đổi 15 phút với Linh để lộ trình được may đo theo sức khoẻ của mẹ<br>
       • Lộ trình 12 tuần, hoặc lộ trình nước rút cho mẹ bắt đầu từ tuần 28<br>
       • Quay clip 1–2 phút, được chỉnh tư thế qua Zalo/Messenger<br>
@@ -89,16 +89,16 @@ yoga-bau-vuot-can-101-san-chau:
     alt: "Phần 2: Cơ Sàn Chậu"
     title: "Phần 2: Cơ Sàn Chậu, Đi Tiểu Nhẹ Nhàng, Rặn Hiệu Quả"
     excerpt: >-
-      <li>Khám phá các nhóm cơ quyết định cuộc sinh, đặc biệt là vùng sàn chậu.</li>
-      <li>Lý thuyết & thực hành giãn và siết cơ sàn chậu → giảm rách tầng sinh môn, giảm són tiểu, phục hồi nhanh sau sinh.</li>
+      <li>Cơ sàn chậu chịu sức nặng của bé suốt thai kỳ, nên mẹ nào cũng cần tập, dù sinh thường hay sinh mổ.</li>
+      <li>Lý thuyết & thực hành giãn và siết cơ sàn chậu → giảm són tiểu, phục hồi nhanh sau sinh.</li>
+      <li>Nếu sinh thường: giãn cơ và rặn đúng cách giúp giảm nguy cơ rách tầng sinh môn.</li>
 yoga-bau-vuot-can-101-giam-dau:
   - image_path: /assets/images/courses/yoga-bau-vuot-can-week10.jpg
-    alt: "Phần 3: Công Cụ Giảm Đau Trong Phòng Sinh"
-    title: "Phần 3: Công Cụ Giảm Đau Trong Phòng Sinh"
+    alt: "Phần 3: Công Cụ Giảm Đau, Giữ Bình Tĩnh Trong Phòng Sinh"
+    title: "Phần 3: Công Cụ Giảm Đau, Giữ Bình Tĩnh Trong Phòng Sinh"
     excerpt: >-
-      <li>Kỹ thuật thở khi chuyển dạ.</li>
-      <li>Squat và các tư thế sinh giúp bé xuống.</li>
-      <li>Thiền và âm thanh để đối phó với cơn đau.</li>
+      <li>Kỹ thuật thở, thiền và âm thanh giúp mẹ bình tĩnh và đối phó với cơn đau.</li>
+      <li>Thở khi chuyển dạ, squat và các tư thế sinh giúp bé xuống.</li>
       <li>1–2 bài tập để mẹ tập quen cách dùng các kỹ thuật này trước ngày sinh.</li>
 
 testimonial_images:
@@ -128,6 +128,8 @@ testimonial_images:
 - Mẹ làm văn phòng, ngồi nhiều, đau lưng, phù chân
 - Mẹ bị tiểu đêm, són tiểu khi cười to, hắt hơi
 - Mẹ từng nghe mẹ mình kể về một lần sinh rất đau, và không muốn câu chuyện đó lặp lại
+- Mẹ sợ đau đến mức đang nghĩ đến sinh mổ hoặc gây tê ngoài màng cứng, nhưng chưa biết mình còn những lựa chọn nào khác
+- Mẹ đã có lịch sinh mổ, muốn chuẩn bị tinh thần và hồi phục nhẹ nhàng
 - Mẹ đã tập yoga bầu trên YouTube, nhưng không chắc mình tập đúng chưa
 - Mẹ bận, không theo được lớp có lịch cố định
 
@@ -135,9 +137,47 @@ Bạn đã tìm đến đúng chỗ :)
 
 {% include feature_row id="yoga-bau-vuot-can-thu-ngo" type="left" %}
 
+## Bộ Công Cụ Giảm Đau Mẹ Mang Theo Mọi Lúc Mọi Nơi
+
+Nhiều mẹ chọn sinh mổ hoặc gây tê ngoài màng cứng vì sợ đau. Đó đều là những lựa chọn y tế chính đáng. Nhưng ít mẹ biết rằng ngoài thuốc, mẹ còn có rất nhiều công cụ tự nhiên để bớt đau, từ lúc bầu, lúc sinh đến sau sinh. **Có công cụ trong tay, mẹ biết mình cần làm gì, và không hoảng loạn.**
+
+<div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:1em; margin:1em 0 1.5em;">
+  <div style="border:2px solid #5fad8e; background:#f3f8f5; padding:1em;">
+    <div style="font-size:1.8em; line-height:1.2;">🤰</div>
+    <strong>Lúc mang bầu</strong>
+    <ul style="font-size:0.9em; margin:0.5em 0 0 1em; padding:0;">
+      <li>Bài tập cho đau lưng, phù chân, chuột rút</li>
+      <li>Cách đi đứng, ngồi, nằm đỡ mỏi</li>
+      <li>Thở và thiền khi khó ngủ, lo lắng</li>
+    </ul>
+  </div>
+  <div style="border:2px solid #5fad8e; background:#f3f8f5; padding:1em;">
+    <div style="font-size:1.8em; line-height:1.2;">🌸</div>
+    <strong>Lúc sinh</strong>
+    <ul style="font-size:0.9em; margin:0.5em 0 0 1em; padding:0;">
+      <li>Thở theo từng cơn gò</li>
+      <li>Tư thế, squat, bóng yoga</li>
+      <li>Âm thanh và thiền để giữ bình tĩnh</li>
+      <li>Partner biết cách hỗ trợ mẹ</li>
+    </ul>
+  </div>
+  <div style="border:2px solid #5fad8e; background:#f3f8f5; padding:1em;">
+    <div style="font-size:1.8em; line-height:1.2;">🌱</div>
+    <strong>Sau sinh</strong>
+    <ul style="font-size:0.9em; margin:0.5em 0 0 1em; padding:0;">
+      <li>Thở khi ngồi dậy, đi lại</li>
+      <li>Bài nhẹ cho lưng, cổ vai gáy</li>
+      <li>Cơ sàn chậu, cơ bụng khi bác sĩ cho phép</li>
+      <li>Thở và thiền giảm căng thẳng</li>
+    </ul>
+  </div>
+</div>
+
+Những công cụ này không thay thế bác sĩ hay thuốc giảm đau khi mẹ cần. Chúng giúp mẹ có thêm lựa chọn, và chủ động hơn trong từng giai đoạn.
+
 ## Hai Lựa Chọn Cho Mẹ
 
-- **Kĩ Thuật Sinh Nở 101** dạy mẹ **cách sinh**: những gì mẹ làm trong phòng sinh.
+- **Kĩ Thuật Sinh Nở 101** chuẩn bị cho mẹ **ngày sinh thường**: những gì mẹ làm trong phòng sinh.
 - **Hành Trình Trọn Vẹn** gồm trọn bộ 101, và chuẩn bị **cơ thể mẹ** để dùng được những kỹ thuật đó, đỡ đau mệt lúc bầu, và hồi phục sau sinh.
 
 ## Hành Trình Trọn Vẹn Gồm Gì
@@ -145,7 +185,8 @@ Bạn đã tìm đến đúng chỗ :)
 Mỗi cuộc sinh diễn ra một cách khác nhau, và có những điều không ai quyết định trước được, nhưng có những điều mẹ có thể chuẩn bị ngay trước phòng sinh. 4 trụ cột dưới đây giúp mẹ:
 
 - **Đỡ đau mệt ngay khi đang bầu:** đau lưng, phù chân, chuột rút, khó ngủ, tiểu đêm
-- **Giảm nguy cơ rách nặng:** cơ sàn chậu, tư thế rặn, chuẩn bị tầng sinh môn
+- **Nếu sinh thường, giảm nguy cơ rách nặng:** cơ sàn chậu, tư thế rặn, chuẩn bị tầng sinh môn
+- **Nếu sinh mổ, bình tĩnh và hồi phục nhẹ nhàng:** thở, thiền, và các bài chuẩn bị cho những ngày đầu sau mổ
 - **Hiểu các lựa chọn đi sinh của mình:** Birth Action Plan, biết hỏi bác sĩ điều gì để cùng bác sĩ quyết định
 - **Hồi phục tốt dù sinh thường hay sinh mổ:** thở, ngồi dậy, đi lại, cơ sàn chậu, cơ bụng, cổ vai gáy.
 
@@ -183,7 +224,7 @@ Không phải động tác nào cũng hợp với mọi mẹ. Ví dụ, nếu đ
 <summary style="cursor:pointer; border:2px solid #5fad8e; background:#f3f8f5; padding:0.8em 1em;"><span style="font-size:1.4em;">🌸</span> <strong>3. Kĩ Thuật Sinh Nở 101</strong><br><span style="font-size:0.85em;">Thở, cơ sàn chậu, squat, thiền, âm thanh, và mọi thứ cần chuẩn bị đi sinh</span></summary>
 <div markdown="1" style="border:2px solid #5fad8e; border-top:none; padding:1em;">
 
-Những kỹ thuật mẹ dùng trong phòng sinh, và mọi thứ mẹ cần chuẩn bị trước ngày đi sinh. Phần này cũng được bán riêng cho mẹ không còn đủ thời gian tập lộ trình.
+Những kỹ thuật mẹ dùng trong phòng sinh khi sinh thường, và mọi thứ mẹ cần chuẩn bị trước ngày đi sinh. Phần này cũng được bán riêng cho mẹ không còn đủ thời gian tập lộ trình.
 
 {% include feature_row id="yoga-bau-vuot-can-101-ban-do" type="left" %}
 
@@ -220,7 +261,7 @@ Dưới đây là 7 tiêu chuẩn Linh dùng để đánh giá một lớp yoga 
 | 1. Giải thích giãn & siết cơ sàn chậu | Thường chỉ có động tác, nhưng không hướng dẫn siết hay giãn | Cả siết và giãn, theo từng giai đoạn |
 | 2. Giải thích từng động tác và ai nên tránh | Ít khi có | Có, và Linh chỉnh theo tình trạng của mẹ |
 | 3. Mở khớp háng để bé dễ xuống | Có | Có |
-| 4. Tăng sức mạnh bụng, mông, chân | Hiếm | Có, giúp đỡ đau lưng và rặn dễ hơn |
+| 4. Tăng sức mạnh bụng, mông, chân | Hiếm | Có, giúp đỡ đau lưng, rặn dễ hơn nếu sinh thường, và hồi phục tốt hơn sau sinh |
 | 5. Bài riêng cho triệu chứng bầu | Rải rác, phải tự tìm | Có sẵn trong lộ trình |
 | 6. Bài tập giúp mẹ chuẩn bị phục hồi sau sinh | Hiếm, thường tách riêng thành khoá sau sinh | Có, mẹ tập quen từ lúc bầu để dùng ngay sau sinh |
 | 7. Củng cố tinh thần, niềm tin vào cơ thể | Không có người đồng hành | Thiền, thở, và Linh đồng hành suốt 12 tuần |
@@ -237,9 +278,11 @@ Mẹ tính số tuần còn lại đến ngày dự sinh:
 | Từ 6 đến 12 tuần (tuần 28–34) | Hành Trình Trọn Vẹn, lộ trình nước rút | Linh chọn các bài ưu tiên: giảm triệu chứng bầu trước, rồi giãn cơ sàn chậu, mở háng, kỹ thuật phòng sinh. Những bài chưa kịp tập, mẹ dùng tiếp sau sinh |
 | Dưới 6 tuần (từ tuần 34) | Kĩ Thuật Sinh Nở 101 | Kỹ thuật dùng ngay trong phòng sinh. Sau sinh, mẹ có thể nâng cấp để có phần chăm sóc sau sinh |
 
-### TEST nhanh 3 phút: mẹ đã sẵn sàng cho sinh thường chưa?
+Mẹ đã có lịch sinh mổ: chọn Hành Trình Trọn Vẹn, vì Kĩ Thuật Sinh Nở 101 tập trung vào sinh thường.
 
-Bài TEST giúp mẹ biết mình cần tìm hiểu và luyện tập thêm điều gì để có hành trình sinh nở nhẹ nhất có thể, đặc biệt là sinh thường. Dành cho mẹ từ tuần 20 trở đi.
+### TEST nhanh 3 phút: mẹ đã sẵn sàng cho ngày sinh chưa?
+
+Bài TEST giúp mẹ biết mình cần tìm hiểu và luyện tập thêm điều gì để có hành trình sinh nở nhẹ nhất có thể, đặc biệt nếu mẹ mong sinh thường. Dành cho mẹ từ tuần 20 trở đi.
 
 [Làm Test Ngay](https://yogacunglinhanh.com/blogs/co-the-ban-da-san-sang-cho-sinh-thuong-chua/){: .btn .btn-tertiary style="margin:0.5em;padding:0.6em 1.2em;background:#301D10;color:white;border-radius:0;text-decoration:none;"}
 
@@ -247,7 +290,7 @@ Bài TEST giúp mẹ biết mình cần tìm hiểu và luyện tập thêm đi�
 
 | | Kĩ Thuật Sinh Nở 101 | ⭐ Hành Trình Trọn Vẹn<br><small>Được chọn nhiều nhất</small> |
 | --- | --- | --- |
-| Kỹ thuật phòng sinh: thở, cơ sàn chậu, squat, thiền, âm thanh | ✅ | ✅ |
+| Kỹ thuật cho ngày sinh thường: thở, cơ sàn chậu, squat, thiền, âm thanh | ✅ | ✅ |
 | 1–2 bài tập để quen dùng kỹ thuật | ✅ | ✅ |
 | Birth Action Plan, các giai đoạn đi sinh, trải nghiệm thật | ✅ | ✅ |
 | Partner chuẩn bị gì, đồ đi sinh cho mẹ | ✅ | ✅ |
@@ -329,7 +372,7 @@ Mình trích 2 bài trong khóa để mẹ xem trước. Xem thêm trên [YouTub
 
 <details>
   <summary><strong>Kĩ Thuật Sinh Nở 101 khác Hành Trình Trọn Vẹn thế nào?</strong></summary>
-  <p>Kĩ Thuật Sinh Nở 101 dạy mẹ những kỹ thuật dùng trong phòng sinh (thở, cơ sàn chậu, squat, thiền, âm thanh) và những gì cần chuẩn bị trước ngày đi sinh. Hành Trình Trọn Vẹn gồm trọn bộ 101, cộng thêm lộ trình tập 12 tuần, bài cho triệu chứng bầu, Linh sửa tư thế riêng, và phần chăm sóc sau sinh. Nếu mẹ còn từ 6 tuần trở lên đến ngày dự sinh, Linh khuyên mẹ chọn Hành Trình Trọn Vẹn.</p>
+  <p>Kĩ Thuật Sinh Nở 101 tập trung vào sinh thường: dạy mẹ những kỹ thuật dùng trong phòng sinh (thở, cơ sàn chậu, squat, thiền, âm thanh) và những gì cần chuẩn bị trước ngày đi sinh. Hành Trình Trọn Vẹn gồm trọn bộ 101, cộng thêm lộ trình tập 12 tuần, bài cho triệu chứng bầu, Linh sửa tư thế riêng, và phần chăm sóc sau sinh. Nếu mẹ còn từ 6 tuần trở lên đến ngày dự sinh, Linh khuyên mẹ chọn Hành Trình Trọn Vẹn.</p>
 </details>
 
 <details>
@@ -345,6 +388,16 @@ Mình trích 2 bài trong khóa để mẹ xem trước. Xem thêm trên [YouTub
 <details>
   <summary><strong>Nếu mình sinh mổ thì khóa có còn đáng không?</strong></summary>
   <p>Có. Trong lúc bầu, các bài tập giúp mẹ đỡ đau lưng, phù chân, khó ngủ. Sau sinh, dù sinh thường hay sinh mổ, mẹ nào cũng cần tập ngồi dậy, đi lại, thở đúng và tập lại cơ sàn chậu, cơ bụng. Đây là những điều mẹ đã tập quen từ lúc bầu. Phần chăm sóc sau sinh trong Hành Trình Trọn Vẹn cũng có hướng dẫn riêng cho mẹ sinh mổ. Mẹ tập lại sau sinh khi bác sĩ cho phép.</p>
+</details>
+
+<details>
+  <summary><strong>Mình đã có lịch sinh mổ chủ động, khóa có phù hợp không?</strong></summary>
+  <p>Có, với Hành Trình Trọn Vẹn. Mẹ vẫn cần đỡ đau mệt lúc bầu, cần thở và thiền để bình tĩnh, và cần chuẩn bị để ngồi dậy, đi lại, hồi phục nhẹ nhàng sau mổ. Phần chăm sóc sau sinh có hướng dẫn riêng cho mẹ sinh mổ. Trong buổi trao đổi 15 phút, mẹ cho Linh biết lịch sinh mổ, Linh sẽ bỏ bớt những bài chỉ dành cho sinh thường và tập trung vào những gì mẹ thật sự cần. Riêng Kĩ Thuật Sinh Nở 101 tập trung vào sinh thường, nên Linh không khuyên mẹ mua riêng gói 101.</p>
+</details>
+
+<details>
+  <summary><strong>Mình định dùng gây tê ngoài màng cứng, có cần học không?</strong></summary>
+  <p>Có. Gây tê là lựa chọn của mẹ và bác sĩ. Nhưng trước khi được gây tê, mẹ thường trải qua nhiều giờ chuyển dạ ở nhà hoặc khi chờ ở bệnh viện, và lúc đó thở, tư thế, âm thanh giúp mẹ bình tĩnh, không hoảng loạn. Bộ công cụ trong khoá cũng giúp mẹ đỡ đau mệt lúc mang bầu và hồi phục sau sinh, những lúc mà thuốc giảm đau lúc sinh không giúp được.</p>
 </details>
 
 <details>
@@ -388,7 +441,7 @@ Mình giải đáp nhiều câu hỏi của các mẹ bầu & mẹ sau sinh tron
 
 ## 🌟 Mỗi tuần mẹ tập là thêm một tuần cơ thể khỏe hơn, tinh thần vững vàng hơn
 
-Khả năng sinh nhẹ nhàng bắt đầu từ những gì mẹ làm bây giờ, không phải lúc bước vào phòng sinh.
+Một ngày sinh nhẹ nhàng hơn và một hành trình hồi phục tốt hơn, dù sinh thường hay sinh mổ, bắt đầu từ những gì mẹ làm bây giờ, không phải lúc bước vào phòng sinh.
 
 <div style="text-align: center;">
   <a href="https://forms.gle/kGEvJtDMStKyrdqe6"
