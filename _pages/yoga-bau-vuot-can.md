@@ -46,7 +46,8 @@ yoga-bau-vuot-can-nen-tang:
       <li>Cách tập Yoga an toàn theo từng giai đoạn thai kỳ.</li>
       <li>Cách đi đứng ngồi hằng ngày giúp giảm đau lưng, phù nề, chuột rút.</li>
       <li>Bài tập riêng cho các triệu chứng bầu: đau lưng, phù chân, khó ngủ, tiểu đêm.</li>
-      <li>Cơ sàn chậu, mở khớp háng, tăng sức mạnh bụng, mông, chân, tập với bóng yoga.</li>
+      <li>Cơ sàn chậu, mở khớp háng, tăng sức mạnh mông, chân, tập với bóng yoga.</li>
+      <li>Tập cơ bụng an toàn lúc bầu, tránh những động tác gây áp lực lên đường giữa bụng.</li>
 yoga-bau-vuot-can-may-do:
   - image_path: /assets/images/courses/yoga-bau-vuot-can-may-do.jpg
     alt: "Phần 2: Lộ Trình May Đo Theo Sức Khoẻ Của Mẹ"
@@ -130,6 +131,7 @@ testimonial_images:
 - Mẹ từng nghe mẹ mình kể về một lần sinh rất đau, và không muốn câu chuyện đó lặp lại
 - Mẹ sợ đau đến mức đang nghĩ đến sinh mổ hoặc gây tê ngoài màng cứng, nhưng chưa biết mình còn những lựa chọn nào khác
 - Mẹ đã có lịch sinh mổ, muốn chuẩn bị tinh thần và hồi phục nhẹ nhàng
+- Mẹ lo bụng bị xổ, khó lấy lại vóc dáng sau sinh
 - Mẹ đã tập yoga bầu trên YouTube, nhưng không chắc mình tập đúng chưa
 - Mẹ bận, không theo được lớp có lịch cố định
 
@@ -148,6 +150,7 @@ Nhiều mẹ chọn sinh mổ hoặc gây tê ngoài màng cứng vì sợ đau.
     <ul style="font-size:0.9em; margin:0.5em 0 0 1em; padding:0;">
       <li>Bài tập cho đau lưng, phù chân, chuột rút</li>
       <li>Cách đi đứng, ngồi, nằm đỡ mỏi</li>
+      <li>Cách ngồi dậy, đứng lên bảo vệ cơ bụng</li>
       <li>Thở và thiền khi khó ngủ, lo lắng</li>
     </ul>
   </div>
@@ -236,10 +239,12 @@ Những kỹ thuật mẹ dùng trong phòng sinh khi sinh thường, và mọi 
 </details>
 
 <details markdown="1" id="tru-cot-4" style="margin:0.8em 0;">
-<summary style="cursor:pointer; border:2px solid #5fad8e; background:#f3f8f5; padding:0.8em 1em;"><span style="font-size:1.4em;">🌱</span> <strong>4. Hồi Phục Sau Sinh</strong><br><span style="font-size:0.85em;">Một lần học, dùng cả hai lần: thở, ngồi dậy, đi lại, cơ sàn chậu, cơ bụng, dù sinh thường hay sinh mổ</span></summary>
+<summary style="cursor:pointer; border:2px solid #5fad8e; background:#f3f8f5; padding:0.8em 1em;"><span style="font-size:1.4em;">🌱</span> <strong>4. Hồi Phục Sau Sinh</strong><br><span style="font-size:0.85em;">Chuẩn bị từ lúc bầu: thở, ngồi dậy, đi lại, cơ sàn chậu, cơ bụng an toàn để hạn chế xổ bụng</span></summary>
 <div markdown="1" style="border:2px solid #5fad8e; border-top:none; padding:1em;">
 
 Những ngày đầu sau sinh, mẹ ngủ còn không đủ, khó mà học thêm điều gì mới. Vì vậy trong lúc tập cho ngày sinh, Linh dạy luôn những tư thế và cách thở mẹ sẽ cần ngay sau sinh. Như thế, đến lúc cần, cơ thể mẹ đã quen, mẹ chỉ việc làm theo.
+
+Nhiều mẹ chỉ biết đến "xổ bụng" (tách cơ bụng) sau khi sinh xong. Trong khoá, mẹ tập cơ bụng an toàn ngay từ lúc bầu, biết những động tác nào nên tránh, và biết cách tự kiểm tra, hồi phục sau sinh.
 
 {% include feature_row id="yoga-bau-vuot-can-sau-sinh" type="left" %}
 
@@ -261,7 +266,7 @@ Dưới đây là 7 tiêu chuẩn Linh dùng để đánh giá một lớp yoga 
 | 1. Giải thích giãn & siết cơ sàn chậu | Thường chỉ có động tác, nhưng không hướng dẫn siết hay giãn | Cả siết và giãn, theo từng giai đoạn |
 | 2. Giải thích từng động tác và ai nên tránh | Ít khi có | Có, và Linh chỉnh theo tình trạng của mẹ |
 | 3. Mở khớp háng để bé dễ xuống | Có | Có |
-| 4. Tăng sức mạnh bụng, mông, chân | Hiếm | Có, giúp đỡ đau lưng, rặn dễ hơn nếu sinh thường, và hồi phục tốt hơn sau sinh |
+| 4. Tập cơ bụng an toàn, tăng sức mạnh mông, chân | Ít khi nói động tác nào gây áp lực lên cơ bụng | Có, giúp hạn chế xổ bụng, đỡ đau lưng, rặn dễ hơn nếu sinh thường, và hồi phục tốt hơn sau sinh |
 | 5. Bài riêng cho triệu chứng bầu | Rải rác, phải tự tìm | Có sẵn trong lộ trình |
 | 6. Bài tập giúp mẹ chuẩn bị phục hồi sau sinh | Hiếm, thường tách riêng thành khoá sau sinh | Có, mẹ tập quen từ lúc bầu để dùng ngay sau sinh |
 | 7. Củng cố tinh thần, niềm tin vào cơ thể | Không có người đồng hành | Thiền, thở, và Linh đồng hành suốt 12 tuần |
@@ -413,6 +418,11 @@ Mình trích 2 bài trong khóa để mẹ xem trước. Xem thêm trên [YouTub
 <details>
   <summary><strong>Tuần nào mình bận, không tập được thì sao?</strong></summary>
   <p>Mẹ tập tiếp theo lộ trình khi rảnh. Lộ trình tập có bài ngắn cho những ngày mệt, và mẹ truy cập được trong 1 năm.</p>
+</details>
+
+<details>
+  <summary><strong>Xổ bụng là gì? Khoá có giúp không?</strong></summary>
+  <p>Xổ bụng là khi hai bên cơ bụng giãn tách ra ở đường giữa. Đây là chuyện thường gặp cuối thai kỳ, vì bụng cần giãn để có chỗ cho bé. Khoá không hứa mẹ sẽ không bị, nhưng giúp mẹ tập cơ bụng an toàn từ lúc bầu, tránh những động tác làm tình trạng nặng hơn, và biết cách tự kiểm tra, tập phục hồi sau sinh. Nếu sau sinh bụng vẫn xổ nhiều hoặc đau, mẹ nên gặp bác sĩ hoặc chuyên viên vật lý trị liệu.</p>
 </details>
 
 <details>
