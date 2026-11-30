@@ -129,8 +129,7 @@ testimonial_images:
 - Mẹ làm văn phòng, ngồi nhiều, đau lưng, phù chân
 - Mẹ bị tiểu đêm, són tiểu khi cười to, hắt hơi
 - Mẹ từng nghe mẹ mình kể về một lần sinh rất đau, và không muốn câu chuyện đó lặp lại
-- Mẹ sợ đau đến mức đang nghĩ đến sinh mổ hoặc gây tê ngoài màng cứng, nhưng chưa biết mình còn những lựa chọn nào khác
-- Mẹ đã có lịch sinh mổ, muốn chuẩn bị tinh thần và hồi phục nhẹ nhàng
+- Mẹ sợ đau đến mức đang nghĩ đến sinh mổ nhưng chưa biết mình còn những lựa chọn nào khác
 - Mẹ lo bụng bị xổ, khó lấy lại vóc dáng sau sinh
 - Mẹ đã tập yoga bầu trên YouTube, nhưng không chắc mình tập đúng chưa
 - Mẹ bận, không theo được lớp có lịch cố định
