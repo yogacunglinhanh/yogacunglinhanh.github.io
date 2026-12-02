@@ -284,6 +284,10 @@ Mẹ tính số tuần còn lại đến ngày dự sinh:
 
 Mẹ đã có lịch sinh mổ: chọn Hành Trình Trọn Vẹn, vì Kĩ Thuật Sinh Nở 101 tập trung vào sinh thường.
 
+## Học Thử: Tham gia Nhóm Yoga cùng Linh Anh bằng cách trả lời 3 câu hỏi ngắn.
+
+[Tham Gia Nhóm](https://www.facebook.com/groups/yogabau.linhanh){: .btn .btn-tertiary style="margin:0.5em;padding:0.6em 1.2em;background:#301D10;color:white;border-radius:0;text-decoration:none;"}
+
 ### TEST nhanh 3 phút: mẹ đã sẵn sàng cho ngày sinh chưa?
 
 Bài TEST giúp mẹ biết mình cần tìm hiểu và luyện tập thêm điều gì để có hành trình sinh nở nhẹ nhất có thể, đặc biệt nếu mẹ mong sinh thường. Dành cho mẹ từ tuần 20 trở đi.
