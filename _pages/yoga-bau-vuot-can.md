@@ -284,15 +284,15 @@ Mẹ tính số tuần còn lại đến ngày dự sinh:
 
 Mẹ đã có lịch sinh mổ: chọn Hành Trình Trọn Vẹn, vì Kĩ Thuật Sinh Nở 101 tập trung vào sinh thường.
 
-## Học Thử: Tham gia Nhóm Yoga cùng Linh Anh bằng cách trả lời 3 câu hỏi ngắn.
+## Học Thử: Tham gia Nhóm Facebook
+
+Nếu bạn đang quan tâm học thử, dành 1 phút để trả lời 3 câu hỏi ngắn, bạn sẽ nhận được
+- Bài tập cho 2 triệu chứng bầu
+- Nguyên tắc tập Yoga Bầu an toàn cho mẹ bầu
+- Cẩm nang trước/sau sinh cho các mẹ bầu
+- Cẩm nang nuôi dạy con từ kinh nghiệm bản thân
 
 [Tham Gia Nhóm](https://www.facebook.com/groups/yogabau.linhanh){: .btn .btn-tertiary style="margin:0.5em;padding:0.6em 1.2em;background:#301D10;color:white;border-radius:0;text-decoration:none;"}
-
-### TEST nhanh 3 phút: mẹ đã sẵn sàng cho ngày sinh chưa?
-
-Bài TEST giúp mẹ biết mình cần tìm hiểu và luyện tập thêm điều gì để có hành trình sinh nở nhẹ nhất có thể, đặc biệt nếu mẹ mong sinh thường. Dành cho mẹ từ tuần 20 trở đi.
-
-[Làm Test Ngay](https://yogacunglinhanh.com/blogs/co-the-ban-da-san-sang-cho-sinh-thuong-chua/){: .btn .btn-tertiary style="margin:0.5em;padding:0.6em 1.2em;background:#301D10;color:white;border-radius:0;text-decoration:none;"}
 
 ## Mức Đầu Tư
 
@@ -364,9 +364,8 @@ Khóa học phù hợp cả với mẹ có vấn đề cơ xương khớp hoặc
 
 [Chat Với Linh Qua Facebook](https://www.facebook.com/ngoclinhdnl/){: .btn .btn-tertiary style="margin:0.5em;padding:0.6em 1.2em;background:#301D10;color:white;border-radius:0;text-decoration:none;"}
 
-## Học Thử: Tham gia Nhóm Yoga cùng Linh Anh bằng cách trả lời 3 câu hỏi ngắn.
+## Học Thử: 
 
-Mình trích 2 video học thử ở dưới, nếu bạn quan tâm đến nhiều video học thử và tips hơn, tham gia nhóm Facebook
 [Tham Gia Nhóm](https://www.facebook.com/groups/yogabau.linhanh){: .btn .btn-tertiary style="margin:0.5em;padding:0.6em 1.2em;background:#301D10;color:white;border-radius:0;text-decoration:none;"}
 
 ### Cơ Chế Sinh Thường Giúp Bạn Chuẩn Bị Cơ Thể Tốt Nhất
