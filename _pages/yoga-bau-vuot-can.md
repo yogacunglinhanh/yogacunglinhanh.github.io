@@ -360,9 +360,10 @@ Khóa học phù hợp cả với mẹ có vấn đề cơ xương khớp hoặc
 
 [Chat Với Linh Qua Facebook](https://www.facebook.com/ngoclinhdnl/){: .btn .btn-tertiary style="margin:0.5em;padding:0.6em 1.2em;background:#301D10;color:white;border-radius:0;text-decoration:none;"}
 
-## Học Thử: Xem Cách Linh Dạy
+## Học Thử: Tham gia Nhóm Yoga cùng Linh Anh bằng cách trả lời 3 câu hỏi ngắn.
 
-Mình trích 2 bài trong khóa để mẹ xem trước. Xem thêm trên [YouTube Yoga cùng Linh Anh](https://www.youtube.com/@yogacunglinhanh-noibanketn8829).
+Mình trích 2 video học thử ở dưới, nếu bạn quan tâm đến nhiều video học thử và tips hơn, tham gia nhóm Facebook
+[Tham Gia Nhóm](https://www.facebook.com/groups/yogabau.linhanh){: .btn .btn-tertiary style="margin:0.5em;padding:0.6em 1.2em;background:#301D10;color:white;border-radius:0;text-decoration:none;"}
 
 ### Cơ Chế Sinh Thường Giúp Bạn Chuẩn Bị Cơ Thể Tốt Nhất
 
@@ -444,9 +445,7 @@ Mình trích 2 bài trong khóa để mẹ xem trước. Xem thêm trên [YouTub
 
 ## Nhóm Facebook Bầu & Sau Sinh
 
-Mình giải đáp nhiều câu hỏi của các mẹ bầu & mẹ sau sinh trong nhóm. Tham gia Nhóm Yoga Trước & Sau Sinh bằng cách trả lời 3 câu hỏi ngắn.
-
-[Tham Gia Nhóm](https://www.facebook.com/groups/yogabau.linhanh){: .btn .btn-tertiary style="margin:0.5em;padding:0.6em 1.2em;background:#301D10;color:white;border-radius:0;text-decoration:none;"}
+Mình giải đáp nhiều câu hỏi của các mẹ bầu & mẹ sau sinh trong nhóm.
 
 ## 🌟 Mỗi tuần mẹ tập là thêm một tuần cơ thể khỏe hơn, tinh thần vững vàng hơn
 
